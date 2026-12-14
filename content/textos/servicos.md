@@ -26,7 +26,7 @@ Coleta, destinação, compra de recicláveis e aluguel de equipamentos com um ú
 ## Intro
 ### Tudo o que a sua empresa precisa para os resíduos
 
-A Líder Resíduos reúne em um só fornecedor os serviços de gestão de resíduos para empresas em todo o Brasil: coleta, transporte, destinação, compra de recicláveis e aluguel de equipamentos.
+A Líder Resíduos reúne em um só fornecedor os serviços de gestão de resíduos para empresas de todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana: coleta, transporte, destinação, compra de recicláveis e aluguel de equipamentos.
 
 Concentrar tudo em uma empresa simplifica a rotina: um contato, um orçamento e a documentação reunida. E o que é reciclável vira receita, abatendo o custo da coleta.
 
@@ -81,7 +81,7 @@ Concentrar tudo em uma empresa simplifica a rotina: um contato, um orçamento e 
 4. **Comprovação** — Sua empresa recebe a documentação do serviço.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **A Líder atende pessoa física?**

@@ -24,7 +24,7 @@ Içamento e transporte de máquinas, contêineres e cargas pesadas com caminhão
 ## Intro
 ### Caminhão munck para içar e transportar
 
-A Líder Resíduos faz locação de caminhão munck em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, obras, transportadoras e empresas de manutenção.
+A Líder Resíduos faz locação de caminhão munck em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, obras, transportadoras e empresas de manutenção.
 
 O caminhão munck tem um guindaste articulado que levanta, posiciona e transporta cargas pesadas. É usado para remover contêineres, carregar máquinas, mudar equipamentos de lugar e retirar sucata volumosa.
 
@@ -51,7 +51,7 @@ O preço da locação de caminhão munck depende da capacidade do guindaste, da 
 Toda carga de resíduo ou sucata sai com o MTR.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quanto custa a locação de caminhão munck?**

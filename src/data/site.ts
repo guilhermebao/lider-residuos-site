@@ -17,7 +17,7 @@ export const company = {
     state: 'MG',
     zip: '',
   },
-  areaServed: ['Brasil'],
+  areaServed: ['Belo Horizonte', 'Contagem', 'Betim', 'Brasil'],
   email: 'comercial@liderresiduos.com.br',
   hours: 'Das 8h às 17h',
 } as const

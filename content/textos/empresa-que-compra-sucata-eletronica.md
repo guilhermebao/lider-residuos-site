@@ -24,7 +24,7 @@ Computadores e equipamentos antigos têm valor. Retiramos no seu endereço e dam
 ## Intro
 ### Descarte de equipamentos com retorno para a sua empresa
 
-A Líder Resíduos é uma empresa que compra sucata eletrônica em todo o Brasil. Atendemos empresas, escritórios, escolas e órgãos que trocaram equipamentos e precisam dar destino ao parque antigo.
+A Líder Resíduos é uma empresa que compra sucata eletrônica em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas, escritórios, escolas e órgãos que trocaram equipamentos e precisam dar destino ao parque antigo.
 
 Mesmo sem funcionar, a sucata eletrônica tem valor pelos metais e componentes. Avaliamos o lote, fazemos a proposta e retiramos no seu endereço.
 
@@ -51,7 +51,7 @@ O descarte correto também evita que o lixo eletrônico vá para o aterro, onde 
 Equipamentos de TI podem guardar dados da empresa. Fazemos a descaracterização dos componentes antes da reciclagem e entregamos documento de destinação para os registros ambientais da sua empresa.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Vocês compram equipamento que não liga?**

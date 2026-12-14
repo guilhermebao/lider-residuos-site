@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Building2, Factory, HardHat, Soup, UtensilsCrossed, type LucideIcon } from 'lucide-react'
+import { Factory, HardHat, Soup, UtensilsCrossed, type LucideIcon } from 'lucide-react'
 import { Seo } from '../components/Seo'
 import { Button } from '../components/ui/Button'
 import { Photo } from '../components/ui/Photo'
@@ -13,7 +13,6 @@ import { localBusinessSchema } from '../lib/schema'
 const clientIcons: Record<(typeof clients)[number]['icon'], LucideIcon> = {
   factory: Factory,
   construction: HardHat,
-  building: Building2,
   restaurant: UtensilsCrossed,
   kitchen: Soup,
 }
@@ -178,7 +177,7 @@ export function Component() {
       <section>
         <div className="container-site flex flex-col gap-5 py-10 md:gap-7 md:py-20">
           <SectionTitle kicker="Nossos clientes" title="Atendemos quem gera resíduo todos os dias" />
-          <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-3 lg:grid-cols-5">
+          <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-3">
             {clients.map((c) => {
               const Icon = clientIcons[c.icon]
               return (

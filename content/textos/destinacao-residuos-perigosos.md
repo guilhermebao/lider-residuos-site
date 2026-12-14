@@ -24,7 +24,7 @@ Resíduos Classe I no destino correto, com transporte adequado e certificado par
 ## Intro
 ### Destino seguro para resíduos Classe I
 
-A Líder Resíduos faz a destinação de resíduos perigosos em todo o Brasil. Atendemos indústrias, mineradoras, oficinas, laboratórios e empresas de manutenção.
+A Líder Resíduos faz a destinação de resíduos perigosos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, oficinas, laboratórios e empresas de manutenção.
 
 Resíduos perigosos não podem ir para aterro comum. Dependendo do tipo, seguem para coprocessamento em fornos de cimento, incineração, tratamento físico-químico ou aterro industrial Classe I.
 
@@ -52,7 +52,7 @@ Identificamos o resíduo, definimos o destino adequado e cuidamos do transporte,
 O CDF comprova o destino do resíduo perigoso e é exigido na renovação de licenças e em auditorias.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é coprocessamento?**

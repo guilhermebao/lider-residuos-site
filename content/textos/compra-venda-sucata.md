@@ -24,7 +24,7 @@ Ferro, inox, cobre, alumínio e outros materiais: cotação rápida, pesagem tra
 ## Intro
 ### Um comprador de sucata para todos os metais
 
-A Líder Resíduos trabalha com compra e venda de sucata em todo o Brasil. Compramos de indústrias, mineradoras, construtoras, serralherias, oficinas, empresas de manutenção e desmanches.
+A Líder Resíduos trabalha com compra e venda de sucata em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, mineradoras, construtoras, serralherias, oficinas, empresas de manutenção e desmanches.
 
 Recebemos sucata ferrosa (ferro e aço) e não ferrosa (cobre, alumínio, inox, latão e bronze), além de recicláveis como papelão e plástico. Separar os materiais por tipo antes da venda aumenta o valor recebido.
 
@@ -53,7 +53,7 @@ Fazemos a coleta no seu endereço, com caminhão com garra para sucata pesada. N
 Cada compra gera o registro do peso e do material. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual metal vale mais?**

@@ -24,7 +24,7 @@ Coleta e transporte de resíduos químicos com segurança, embalagem adequada e 
 ## Intro
 ### Coleta de resíduos químicos com segurança
 
-A Líder Resíduos faz a coleta e o transporte de resíduos químicos em todo o Brasil. Atendemos indústrias, mineradoras, laboratórios, oficinas e empresas de manutenção.
+A Líder Resíduos faz a coleta e o transporte de resíduos químicos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, laboratórios, oficinas e empresas de manutenção.
 
 Resíduos químicos são classificados como perigosos e exigem cuidados em todas as etapas: embalagem adequada, identificação, veículo próprio e motorista com curso MOPP.
 
@@ -51,7 +51,7 @@ Antes da coleta, identificamos o resíduo e a sua classificação. Com isso, def
 O transporte de resíduos químicos exige MTR, ficha de emergência e veículo identificado conforme as normas de transporte de produtos perigosos. Ao final, sua empresa recebe o CDF.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Vocês têm licença para transportar resíduos químicos?**

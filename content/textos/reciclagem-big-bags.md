@@ -24,7 +24,7 @@ Big bags usados ocupam espaço e não podem ir para o lixo comum. Retiramos, com
 ## Intro
 ### Destino certo para os big bags da sua empresa
 
-A Líder Resíduos faz a reciclagem de big bags em todo o Brasil. Atendemos indústrias, mineradoras, construtoras e empresas do agronegócio que recebem insumos nessas embalagens.
+A Líder Resíduos faz a reciclagem de big bags em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, construtoras e empresas do agronegócio que recebem insumos nessas embalagens.
 
 Os big bags são feitos de polipropileno, um plástico reciclável. Depois do uso, podem ser reaproveitados ou reciclados, desde que não tenham contido produtos perigosos.
 
@@ -52,7 +52,7 @@ Não recebemos big bags que armazenaram produtos perigosos sem descontaminação
 A coleta é registrada com a documentação de transporte e destinação. O MTR é emitido pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Vocês compram big bag usado?**

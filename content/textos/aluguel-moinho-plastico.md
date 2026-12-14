@@ -24,7 +24,7 @@ Moa sobras, refugos e embalagens plásticas na sua empresa e reduza volume, arma
 ## Intro
 ### Moinho para plástico sem investir na máquina
 
-A Líder Resíduos faz aluguel de moinho para plástico em todo o Brasil. O equipamento atende indústrias de transformação, injetoras e empresas que geram muito plástico rígido.
+A Líder Resíduos faz aluguel de moinho para plástico em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. O equipamento atende indústrias de transformação, injetoras e empresas que geram muito plástico rígido.
 
 O plástico moído ocupa uma fração do volume original, é mais fácil de armazenar e pode voltar para a produção ou ser vendido com preço melhor.
 
@@ -51,7 +51,7 @@ A Líder também compra o plástico moído e separado por tipo, o que ajuda a pa
 A venda do plástico moído gera o registro do peso e do tipo de material. O MTR é emitido pela sua empresa, como geradora.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual a diferença entre moinho e triturador?**

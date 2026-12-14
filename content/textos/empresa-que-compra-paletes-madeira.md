@@ -24,7 +24,7 @@ Libere o pátio e venda os paletes que sobram: retiramos no seu endereço e paga
 ## Intro
 ### Venda seus paletes usados
 
-A Líder Resíduos é uma empresa que compra paletes de madeira, também chamados de pallets, em todo o Brasil. Compramos de indústrias, transportadoras, atacados e centros de distribuição que acumulam paletes depois de receber mercadoria.
+A Líder Resíduos é uma empresa que compra paletes de madeira, também chamados de pallets, em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, transportadoras, atacados e centros de distribuição que acumulam paletes depois de receber mercadoria.
 
 Paletes parados ocupam espaço e viram problema no pátio. Retiramos o lote e damos novo uso à madeira, que volta para o ciclo produtivo sem ir para o aterro.
 
@@ -48,7 +48,7 @@ Para empresas que recebem carga com frequência, fazemos coleta programada de pa
 Cada coleta gera o registro da quantidade retirada. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Vocês compram palete quebrado?**

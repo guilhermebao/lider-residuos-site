@@ -24,7 +24,7 @@ Seu papelão vira receita: buscamos no seu endereço, pesamos e pagamos pelo mat
 ## Intro
 ### Venda o papelão que sua empresa descarta
 
-A Líder Resíduos trabalha com compra e venda de sucata de papelão em todo o Brasil. Compramos de supermercados, lojas, indústrias, centros de distribuição e condomínios que geram caixas e aparas todos os dias.
+A Líder Resíduos trabalha com compra e venda de sucata de papelão em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de supermercados, lojas, indústrias e centros de distribuição que geram caixas e aparas todos os dias.
 
 Em vez de pagar para descartar, sua empresa vende o papelão. Buscamos o material no endereço, fazemos a pesagem e o pagamento conforme a cotação combinada.
 
@@ -50,7 +50,7 @@ O papelão seco, limpo e sem mistura com lixo orgânico tem o melhor preço. Par
 Cada coleta gera o registro do peso e do material recolhido, que a sua empresa pode usar nos controles de resíduos e de sustentabilidade. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual o preço do quilo do papelão?**

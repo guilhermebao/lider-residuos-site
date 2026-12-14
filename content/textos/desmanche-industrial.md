@@ -24,7 +24,7 @@ Desmontamos estruturas, linhas de produção e instalações inteiras, retiramos
 ## Intro
 ### Desmobilização de fábricas, galpões e linhas de produção
 
-A Líder Resíduos faz desmanche industrial em todo o Brasil. Atendemos empresas que vão fechar ou mudar uma unidade, trocar uma linha de produção ou liberar um galpão.
+A Líder Resíduos faz desmanche industrial em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas que vão fechar ou mudar uma unidade, trocar uma linha de produção ou liberar um galpão.
 
 O serviço vai além de uma máquina: inclui estruturas metálicas, coberturas, tubulações, cabeamento e equipamentos. Planejamos a desmontagem por etapas, para o local ficar livre no prazo combinado.
 
@@ -51,7 +51,7 @@ Toda a sucata industrial é separada por tipo e comprada pela Líder. Os resídu
 Os materiais retirados saem com documentação de transporte e destinação. O MTR é emitido pela sua empresa, como geradora.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual a diferença entre desmanche industrial e desmanche de máquinas?**

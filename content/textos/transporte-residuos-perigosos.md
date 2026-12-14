@@ -24,7 +24,7 @@ Coleta e transporte de resíduos Classe I com veículo adequado, motorista habil
 ## Intro
 ### Coleta de resíduos perigosos dentro das normas
 
-A Líder Resíduos faz a coleta e o transporte de resíduos perigosos em todo o Brasil. Atendemos indústrias, mineradoras, oficinas, laboratórios e empresas de manutenção.
+A Líder Resíduos faz a coleta e o transporte de resíduos perigosos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, oficinas, laboratórios e empresas de manutenção.
 
 Resíduos perigosos (Classe I, pela ABNT NBR 10004) são inflamáveis, corrosivos, reativos ou tóxicos. O transporte segue as regras de produtos perigosos: veículo identificado, kit de emergência, ficha de emergência e motorista com curso MOPP.
 
@@ -51,7 +51,7 @@ Antes da coleta, classificamos o resíduo e orientamos a embalagem. Depois, leva
 O transporte de resíduos perigosos exige MTR, ficha de emergência e documentação do veículo e do motorista. Ao final, a sua empresa recebe o CDF.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que são resíduos perigosos?**

@@ -26,7 +26,7 @@ Ajudamos empresas de todo o Brasil a dar o destino adequado aos seus resíduos e
 ## Intro
 ### Nossa história
 
-A Líder Resíduos é uma empresa mineira especializada em coleta, transporte e destinação de resíduos, compra de materiais recicláveis e aluguel de equipamentos. Atendemos empresas em todo o Brasil.
+A Líder Resíduos é uma empresa mineira especializada em coleta, transporte e destinação de resíduos, compra de materiais recicláveis e aluguel de equipamentos. Atendemos empresas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana.
 
 [CONFIRMAR ano de fundação e história: como a empresa começou, quem fundou e como cresceu]
 
@@ -60,7 +60,7 @@ Trabalhamos com indústrias, construtoras e cozinhas industriais, sempre com o o
 Possuímos todas as licenças ambientais exigidas pela legislação vigente para as atividades de coleta, transporte e destinação de resíduos.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Onde fica a Líder Resíduos?**

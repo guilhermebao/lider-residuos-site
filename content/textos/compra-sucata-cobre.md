@@ -22,9 +22,9 @@ Compra de sucata de cobre em todo o Brasil
 Fios, cabos, tubos e cobre misto: cotação conforme o mercado, pesagem transparente e coleta no seu endereço.
 
 ## Intro
-### Venda seu cobre para uma empresa de BH
+### Venda seu cobre para uma empresa mineira
 
-A Líder Resíduos faz compra de sucata de cobre em todo o Brasil. Compramos de indústrias, construtoras, eletricistas, empresas de manutenção e desmanches.
+A Líder Resíduos faz compra de sucata de cobre em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, construtoras, eletricistas, empresas de manutenção e desmanches.
 
 O valor do quilo segue a cotação do cobre no mercado e muda conforme o tipo, a limpeza e o volume. Cobre separado e sem capa vale mais que o misto, por isso orientamos a separação antes da pesagem.
 
@@ -52,7 +52,7 @@ Coletamos o material no seu endereço, com pesagem na frente do vendedor e pagam
 Cada compra gera o registro do peso e do tipo de material. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quanto está o quilo do cobre hoje?**

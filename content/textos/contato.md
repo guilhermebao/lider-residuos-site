@@ -26,7 +26,7 @@ Peça seu orçamento de coleta, destinação, compra de recicláveis ou aluguel 
 ## Intro
 ### Orçamento de gestão de resíduos em todo o Brasil
 
-Precisa descartar resíduos, vender sucata ou alugar uma caçamba? Fale com a Líder Resíduos pelo WhatsApp, por telefone ou pelo formulário. Atendemos empresas em todo o Brasil.
+Precisa descartar resíduos, vender sucata ou alugar uma caçamba? Fale com a Líder Resíduos pelo WhatsApp, por telefone ou pelo formulário. Atendemos empresas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana.
 
 Para agilizar o orçamento, informe o tipo de material, o volume aproximado e o endereço. Fotos ajudam bastante.
 
@@ -44,7 +44,7 @@ Campos: Nome · Empresa · Telefone/WhatsApp · E-mail · Cidade · O que você 
 Texto do botão: Enviar pedido de orçamento
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual o jeito mais rápido de pedir orçamento?**

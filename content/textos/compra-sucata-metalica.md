@@ -24,7 +24,7 @@ Ferro, aço, inox, cobre e alumínio: cotação por tipo de metal, coleta com ca
 ## Intro
 ### Venda a sucata de metal da sua empresa
 
-A Líder Resíduos faz compra de sucata metálica em todo o Brasil. Compramos de indústrias, metalúrgicas, construtoras, serralherias e empresas de manutenção.
+A Líder Resíduos faz compra de sucata metálica em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, metalúrgicas, construtoras, serralherias e empresas de manutenção.
 
 Recebemos sucata ferrosa (ferro e aço) e não ferrosa (inox, cobre, alumínio, latão e bronze). Cada metal tem cotação própria, por isso separar os materiais antes da pesagem aumenta o valor recebido.
 
@@ -52,7 +52,7 @@ Para sucata pesada ou volumosa, fazemos a retirada com caminhão com garra ou mu
 Cada compra gera o registro do peso e do tipo de metal. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual a diferença entre sucata ferrosa e não ferrosa?**

@@ -24,7 +24,7 @@ Produtos que não podem voltar ao mercado são destruídos, perdem a identifica�
 ## Intro
 ### Proteja a sua marca e destine o produto corretamente
 
-A Líder Resíduos faz a descaracterização de resíduos industriais em todo o Brasil. Atendemos indústrias, mineradoras, distribuidores, varejistas e importadores.
+A Líder Resíduos faz a descaracterização de resíduos industriais em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, distribuidores, varejistas e importadores.
 
 Descaracterizar é tornar o produto impróprio para uso e sem identificação de marca. O processo evita que lotes vencidos, avariados, recolhidos ou falsificados voltem ao mercado de forma irregular.
 
@@ -52,7 +52,7 @@ Fazemos a destruição por trituração, prensagem ou separação dos materiais,
 Ao final, emitimos o documento que comprova a destruição e o destino do lote, com registro fotográfico caso seja preciso.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é descaracterização de produtos?**

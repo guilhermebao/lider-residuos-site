@@ -24,7 +24,7 @@ Máquinas paradas ocupam espaço e ainda têm valor. Desmontamos, retiramos e co
 ## Intro
 ### Transforme máquinas paradas em espaço livre e receita
 
-A Líder Resíduos faz o desmanche de máquinas industriais em todo o Brasil. Atendemos indústrias que precisam retirar equipamentos obsoletos, quebrados ou sem uso.
+A Líder Resíduos faz o desmanche de máquinas industriais em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias que precisam retirar equipamentos obsoletos, quebrados ou sem uso.
 
 Avaliamos a máquina no local, fazemos a desmontagem e a retirada com caminhão munck ou com garra, e separamos os materiais: ferro, aço, inox, cobre e alumínio.
 
@@ -51,7 +51,7 @@ O valor da sucata metálica é considerado na proposta. Em muitos casos, a venda
 O serviço gera a documentação de transporte e destinação dos materiais retirados. O MTR é emitido pela sua empresa, como geradora.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Vocês compram máquina parada?**

@@ -24,7 +24,7 @@ Coletas, volumes, destinos e documentos dos resíduos da sua empresa reunidos em
 ## Intro
 ### Controle dos resíduos sem planilhas soltas
 
-A Líder Resíduos oferece um software próprio de gestão de resíduos para as empresas atendidas em todo o Brasil.
+A Líder Resíduos oferece um software próprio de gestão de resíduos para as empresas atendidas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana.
 
 Com o sistema, a sua empresa acompanha o histórico de coletas, o volume de cada tipo de resíduo, o destino dado e os documentos de cada envio, como MTR e CDF.
 
@@ -52,7 +52,7 @@ Os relatórios ajudam em auditorias, na renovação da licença ambiental, no in
 MTR, CDF e comprovantes de cada coleta ficam organizados por data, prontos para a fiscalização.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O software é cobrado à parte?**

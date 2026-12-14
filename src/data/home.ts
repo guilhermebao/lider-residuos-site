@@ -19,7 +19,7 @@ export const materials = [
 export const services = [
   {
     title: 'Coleta e destinação',
-    text: 'Resíduos industriais e da construção civil, hotéis, condomínios, clubes e cozinhas industriais. Implantação de coleta seletiva.',
+    text: 'Resíduos industriais, da construção civil e de cozinhas industriais. Implantação de coleta seletiva.',
     href: '/empresa-coleta-residuos-industriais',
     photo: 'Foto: fardos de papelão prensado',
   },
@@ -60,7 +60,6 @@ export const statsAreIllustrative = false
 export const clients = [
   { icon: 'factory', name: 'Indústrias', text: 'Sucata ferrosa e não ferrosa, papelão, plástico e resíduos de processo' },
   { icon: 'construction', name: 'Construção civil', text: 'Entulho, madeira, metais e caçambas' },
-  { icon: 'building', name: 'Condomínios', text: 'Coleta seletiva e recicláveis do dia a dia' },
   { icon: 'restaurant', name: 'Restaurantes', text: 'Orgânicos, óleo, vidro e embalagens' },
   { icon: 'kitchen', name: 'Cozinhas industriais', text: 'Grandes volumes de orgânicos e embalagens' },
 ] as const

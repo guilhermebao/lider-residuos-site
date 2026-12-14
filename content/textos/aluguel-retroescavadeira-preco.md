@@ -24,7 +24,7 @@ Retroescavadeira para escavar, carregar entulho e limpar terrenos, com ou sem op
 ## Intro
 ### Retroescavadeira para obras e limpeza de terrenos
 
-A Líder Resíduos faz aluguel de retroescavadeira em todo o Brasil. O equipamento atende obras, demolições, indústrias e condomínios.
+A Líder Resíduos faz aluguel de retroescavadeira em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. O equipamento atende obras, demolições e indústrias.
 
 A retroescavadeira escava, carrega e nivela. É usada para abrir valas, remover entulho, limpar terrenos e carregar caçambas e caminhões.
 
@@ -53,7 +53,7 @@ Se o serviço gerar entulho, a Líder também fornece caçambas e caminhões par
 Quando o serviço gera entulho, a Líder faz o transporte e a destinação, com MTR e CDF.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quanto custa o aluguel de retroescavadeira?**

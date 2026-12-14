@@ -24,7 +24,7 @@ export function localBusinessSchema() {
       addressCountry: 'BR',
     },
     email: company.email,
-    areaServed: { '@type': 'Country', name: 'Brasil' },
+    areaServed: company.areaServed.map((name) => (name === 'Brasil' ? { '@type': 'Country', name } : { '@type': 'City', name })),
     // TODO: incluir openingHoursSpecification quando o cliente confirmar os dias (horário: 8h às 17h)
   }
 }
@@ -65,7 +65,7 @@ export function serviceSchema(name: string, description: string, path: string) {
     description,
     url: `${SITE_URL}${path}`,
     provider: { '@id': `${SITE_URL}/#empresa` },
-    areaServed: { '@type': 'Country', name: 'Brasil' },
+    areaServed: company.areaServed.map((name) => (name === 'Brasil' ? { '@type': 'Country', name } : { '@type': 'City', name })),
   }
 }
 

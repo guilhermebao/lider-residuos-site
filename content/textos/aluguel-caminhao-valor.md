@@ -24,7 +24,7 @@ O caminhão certo para transportar resíduos, caçambas, contêineres e máquina
 ## Intro
 ### Caminhão para alugar conforme o seu serviço
 
-A Líder Resíduos faz aluguel de caminhão em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas, indústrias e obras que precisam transportar resíduos, trocar contêineres, içar máquinas ou movimentar grandes volumes.
+A Líder Resíduos faz aluguel de caminhão em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas, indústrias e obras que precisam transportar resíduos, trocar contêineres, içar máquinas ou movimentar grandes volumes.
 
 A frota inclui caminhões roll-on, munck, poliguindaste, com garra e carretas Indicamos o veículo conforme o tipo de carga, o peso e o acesso ao local.
 
@@ -51,7 +51,7 @@ O valor do aluguel de caminhão depende do tipo de caminhão, da distância, do 
 Quando o caminhão transporta resíduos, o serviço sai com o MTR (Manifesto de Transporte de Resíduos), emitido pela empresa geradora do resíduo.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quanto custa alugar um caminhão?**
@@ -64,7 +64,7 @@ Fica a critério do cliente: com ou sem motorista.
 Somente por diária.
 
 **Atendem fora de BH?**
-Sim, em toda a região metropolitana. Outras cidades sob consulta.
+Sim. Atendemos todo o Brasil, com foco em BH, Contagem, Betim e região metropolitana.
 
 ## Serviços relacionados
 - Aluguel de caminhão munck — /preco-locacao-caminhao-munck

@@ -24,7 +24,7 @@ Um só fornecedor para separar, coletar, vender o que é reciclável e destinar 
 ## Intro
 ### Gerenciamento de resíduos do início ao fim
 
-A Líder Resíduos é uma empresa de gerenciamento de resíduos que cuida de toda a gestão de resíduos da sua operação, da separação na origem até o certificado de destinação. Atendemos empresas em todo o Brasil.
+A Líder Resíduos é uma empresa de gerenciamento de resíduos que cuida de toda a gestão de resíduos da sua operação, da separação na origem até o certificado de destinação. Atendemos empresas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana.
 
 O trabalho começa com um diagnóstico: quais resíduos a empresa gera, em que volume e onde ficam armazenados. A partir dele, organizamos a coleta seletiva interna, definimos a frequência das coletas e o destino de cada material.
 
@@ -56,7 +56,7 @@ Com tudo concentrado em um fornecedor, sua equipe deixa de administrar vários p
 Cada coleta é registrada com MTR e a destinação é comprovada com o CDF. Os relatórios consolidam volumes e destinos por período, úteis para renovação de licença ambiental, auditorias de clientes e metas de sustentabilidade.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é gerenciamento de resíduos?**

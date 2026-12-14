@@ -24,7 +24,7 @@ Caçambas para obras, reformas e empresas, com entrega, retirada e destinação 
 ## Intro
 ### Caçambas de vários tamanhos, com destino certo para o entulho
 
-A Líder Resíduos faz aluguel de caçamba em todo o Brasil. Atendemos obras, reformas, indústrias, comércios e condomínios que precisam descartar entulho e resíduos sem acumular material no local.
+A Líder Resíduos faz aluguel de caçamba em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos obras, reformas, indústrias e comércios que precisam descartar entulho e resíduos sem acumular material no local.
 
 Entregamos a caçamba no endereço, retiramos quando estiver cheia e levamos o material para reciclagem ou aterro licenciado. Assim você evita multas por descarte irregular e não precisa se preocupar com o destino do resíduo.
 
@@ -51,7 +51,7 @@ O valor do aluguel de caçamba depende do tamanho, do tipo de material, do tempo
 Empresas e obras que precisam comprovar o descarte emitem o MTR e recebem o CDF ao final da destinação.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quanto custa o aluguel de caçamba?**
@@ -67,7 +67,7 @@ Para a reforma de um cômodo, 5 ou 7 m³ costumam bastar. Na dúvida, envie foto
 A caçamba em via pública segue as regras de cada prefeitura. Orientamos no momento do pedido.
 
 **Vocês atendem fora de BH?**
-Sim, em Contagem, Betim e nas cidades da região metropolitana.
+Sim. Atendemos todo o Brasil, com foco em BH, Contagem, Betim e região metropolitana.
 
 ## Serviços relacionados
 - Destinação de resíduos da construção civil — /destinacao-residuos-da-construcao-civil

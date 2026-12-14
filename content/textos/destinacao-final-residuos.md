@@ -24,7 +24,7 @@ O descarte correto dos resíduos da sua empresa, do transporte até o certificad
 ## Intro
 ### Descarte de resíduos com destino comprovado
 
-A Líder Resíduos faz a destinação final de resíduos em todo o Brasil. Atendemos empresas de todos os portes, de comércios e condomínios a indústrias.
+A Líder Resíduos faz a destinação final de resíduos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas de todos os portes, do comércio à indústria.
 
 A destinação final é a última etapa da gestão de resíduos: o material vai para reciclagem, reaproveitamento, tratamento ou aterro licenciado, conforme o tipo. A Política Nacional de Resíduos Sólidos determina essa ordem de prioridade.
 
@@ -52,7 +52,7 @@ Cuidamos do processo completo: coleta, transporte e entrega na unidade de destin
 Cada envio é registrado com o MTR e a destinação é comprovada com o CDF. Guarde esses documentos: eles provam que a sua empresa cumpriu a responsabilidade sobre o resíduo.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é destinação final de resíduos?**

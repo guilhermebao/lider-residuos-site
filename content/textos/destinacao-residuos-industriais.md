@@ -24,7 +24,7 @@ Cada resíduo no destino certo, conforme a classe do material e a legislação a
 ## Intro
 ### O destino correto para os resíduos da sua indústria
 
-A Líder Resíduos faz a destinação de resíduos industriais em todo o Brasil. Coletamos, transportamos e encaminhamos cada material para o destino adequado.
+A Líder Resíduos faz a destinação de resíduos industriais em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Coletamos, transportamos e encaminhamos cada material para o destino adequado.
 
 A destinação depende da classe do resíduo, definida pela norma ABNT NBR 10004: Classe I (perigosos) e Classe II (não perigosos). Orientamos a sua empresa na classificação antes da coleta.
 
@@ -53,7 +53,7 @@ A empresa geradora responde pelo resíduo até o destino final. Guardar o MTR e 
 O CDF comprova o destino do resíduo para a fiscalização, auditorias e a renovação da licença ambiental.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é destinação final de resíduos?**

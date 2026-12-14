@@ -24,7 +24,7 @@ Transforme papelão e plástico soltos em fardos compactos: mais espaço no esto
 ## Intro
 ### Prensa enfardadeira sem investir na máquina
 
-A Líder Resíduos faz aluguel de prensa enfardadeira para reciclagem todo o Brasil. A prensa é indicada para supermercados, atacados, indústrias e centros de distribuição que geram grande volume de recicláveis.
+A Líder Resíduos faz aluguel de prensa enfardadeira para reciclagem em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. A prensa é indicada para supermercados, atacados, indústrias e centros de distribuição que geram grande volume de recicláveis.
 
 Sem prensa, o material solto ocupa espaço, exige mais coletas e vale menos. Com os fardos, sua empresa libera área no estoque, reduz o número de viagens e recebe mais por quilo.
 
@@ -50,7 +50,7 @@ Além de alugar a prensa, a Líder compra os fardos produzidos. Em muitos casos,
 Cada coleta de fardos gera o registro do peso e do tipo de material, útil para os controles de resíduos e de reciclagem da sua empresa. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quanto custa alugar uma prensa?**

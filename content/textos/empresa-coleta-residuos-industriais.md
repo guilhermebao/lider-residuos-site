@@ -24,7 +24,7 @@ Retiramos os resíduos da sua empresa com frota própria e damos o destino corre
 ## Intro
 ### Uma empresa de coleta de resíduos industriais para toda a sua operação
 
-A Líder Resíduos faz a coleta de resíduos industriais em todo o Brasil. Atendemos indústrias, mineradoras, construtoras, centros de distribuição, hotéis e cozinhas industriais que precisam destinar seus resíduos conforme legislação vigente.
+A Líder Resíduos faz a coleta de resíduos industriais em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, construtoras, centros de distribuição e cozinhas industriais que precisam destinar seus resíduos conforme legislação vigente.
 
 Cada coleta começa pela identificação do material, o caminhão e o recipiente ideal para o volume: caçambas, contêineres ou carga direta no caminhão.
 
@@ -55,7 +55,7 @@ Para quem gera resíduos todos os dias, montamos uma rotina de coleta programada
 Toda coleta sai com o MTR (Manifesto de Transporte de Resíduos) e ao final a sua empresa recebe o CDF (Certificado de Destinação Final). Esses documentos comprovam à fiscalização que o resíduo teve o destino correto, como exige a Política Nacional de Resíduos Sólidos.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual a quantidade mínima para a coleta?**

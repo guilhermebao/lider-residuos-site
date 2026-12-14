@@ -24,7 +24,7 @@ Reduza o volume dos resíduos, reaproveite material e descaracterize produtos se
 ## Intro
 ### Triturador industrial pelo tempo que a sua operação precisar
 
-A Líder Resíduos faz locação de triturador industrial para empresas em todo o Brasil. O aluguel de triturador atende quem precisa reduzir o volume de resíduos, preparar material para reciclagem ou destruir produtos que não podem voltar ao mercado.
+A Líder Resíduos faz locação de triturador industrial para empresas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. O aluguel de triturador atende quem precisa reduzir o volume de resíduos, preparar material para reciclagem ou destruir produtos que não podem voltar ao mercado.
 
 Resíduo triturado ocupa menos espaço. Isso diminui o número de viagens de caminhão e o custo de transporte, além de facilitar o armazenamento no pátio.
 
@@ -52,7 +52,7 @@ Ao final, a Líder pode coletar o material triturado e dar o destino correto, ou
 Quando a trituração é usada para descaracterizar produtos, a empresa recebe a comprovação da destruição e da destinação do lote. O MTR é emitido pela sua empresa, como geradora.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual o período mínimo de locação?**

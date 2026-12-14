@@ -24,7 +24,7 @@ Entulho, madeira, metais e outros resíduos de obra no destino certo, com caçam
 ## Intro
 ### Resíduos de obra com destino correto
 
-A Líder Resíduos faz a destinação de resíduos da construção civil em todo o Brasil. Atendemos construtoras, empreiteiras, reformas e indústrias.
+A Líder Resíduos faz a destinação de resíduos da construção civil em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos construtoras, empreiteiras, reformas e indústrias.
 
 A Resolução CONAMA 307 divide os resíduos de obra em classes: A (entulho reutilizável, como concreto e tijolo), B (recicláveis, como madeira, metal, plástico e papelão), C (sem tecnologia de reciclagem viável, como alguns tipos de gesso) e D (perigosos, como tintas e solventes). Cada classe tem um destino próprio.
 
@@ -52,7 +52,7 @@ Fornecemos caçambas para a separação na obra, fazemos o transporte dos resíd
 Obras que precisam apresentar o Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC) ou comprovar a destinação recebem o MTR e o CDF.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Para onde vai o entulho?**

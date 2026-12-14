@@ -24,7 +24,7 @@ Cobre, alumínio, latão, bronze e inox: os metais de maior valor na reciclagem,
 ## Intro
 ### Os metais que mais valem na reciclagem
 
-A Líder Resíduos faz compra de metais não ferrosos em todo o Brasil. Compramos de indústrias, empresas de manutenção, eletricistas, serralherias e desmanches.
+A Líder Resíduos faz compra de metais não ferrosos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, empresas de manutenção, eletricistas, serralherias e desmanches.
 
 Metais não ferrosos são os que não contêm ferro: cobre, alumínio, latão, bronze e a maioria dos aços inox. Eles não enferrujam, podem ser reciclados várias vezes e têm valor por quilo maior que o ferro.
 
@@ -52,7 +52,7 @@ Cada metal tem cotação própria. Separar os materiais antes da venda é a form
 Cada compra gera o registro do peso e de cada metal. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que são metais não ferrosos?**

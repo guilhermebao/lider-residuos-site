@@ -24,7 +24,7 @@ Levamos o resíduo da sua empresa até a reciclagem ou a destinação licenciada
 ## Intro
 ### Transporte de resíduos com frota própria
 
-A Líder Resíduos faz o transporte de resíduos de empresas, indústrias e obras em todo o Brasil. Retiramos o material no seu endereço e levamos até o destino correto.
+A Líder Resíduos faz o transporte de resíduos de empresas, indústrias e obras em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Retiramos o material no seu endereço e levamos até o destino correto.
 
 Escolhemos o veículo conforme o tipo e o volume do resíduo: caminhões roll-on, munck, poliguindaste, com garra e carretas, além de caçambas de vários tamanhos.
 
@@ -50,7 +50,7 @@ O gerador do resíduo responde por ele até a destinação final. Por isso, cont
 Cada transporte sai com o MTR emitido no sistema do órgão ambiental e a destinação é comprovada com o CDF. Assim a sua empresa fica em dia com a fiscalização.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quem emite o MTR?**

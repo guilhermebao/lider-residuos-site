@@ -24,7 +24,7 @@ Caixas, filme, PET e aparas de produção: buscamos no seu endereço, pesamos e 
 ## Intro
 ### Venda o plástico que a sua empresa gera
 
-A Líder Resíduos faz compra de sucata de plástico em todo o Brasil. Compramos de indústrias, distribuidoras, supermercados e comércios que geram plástico na operação.
+A Líder Resíduos faz compra de sucata de plástico em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, distribuidoras, supermercados e comércios que geram plástico na operação.
 
 O plástico separado por tipo e sem contaminação tem o melhor valor. Orientamos a sua equipe na separação para que o material renda mais na venda.
 
@@ -51,7 +51,7 @@ Para quem gera muito plástico, alugamos prensa enfardadeira e moinho. O materia
 Cada coleta gera o registro do peso e do tipo de plástico recolhido, para os controles de resíduos da sua empresa.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual o preço do quilo do plástico?**

@@ -24,7 +24,7 @@ Papelão, plástico, metais, paletes e outros materiais: compramos os recicláve
 ## Intro
 ### Um comprador para todos os recicláveis da sua empresa
 
-A Líder Resíduos atua no comércio de recicláveis em todo o Brasil. Compramos de indústrias, supermercados, centros de distribuição, condomínios e comércios.
+A Líder Resíduos atua no comércio de recicláveis em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, supermercados, centros de distribuição e comércios.
 
 Em vez de negociar cada material com um comprador diferente, sua empresa vende tudo para a Líder: papelão, plástico, sucata metálica, paletes, big bags e sucata eletrônica.
 
@@ -53,7 +53,7 @@ A separação por tipo aumenta o valor de cada material. Orientamos a sua equipe
 Cada coleta gera o registro dos materiais e do peso, útil para relatórios de reciclagem e sustentabilidade. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Atendimento em todo o território nacional
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Vocês compram vários materiais na mesma coleta?**
