@@ -14,9 +14,19 @@ const byKicker: Record<string, string> = {
   'Resíduos perigosos': 'Foto: tambores identificados para coleta',
 }
 
-const srcBySlug: Record<string, string> = {
-  // 'empresa-coleta-residuos-industriais': '/img/caminhao-lider.webp',
-}
+/** Slugs com foto em public/img/servicos/<slug>.webp */
+const withPhoto = new Set<string>([
+  'empresa-coleta-residuos-industriais',
+  'transporte-residuos',
+  'compra-sucata-cobre',
+  'empresa-que-compra-sucata-aluminio',
+  'compra-sucata-aco-inox',
+  'empresa-que-compra-sucata-ferro',
+])
+
+const srcBySlug: Record<string, string> = Object.fromEntries(
+  [...withPhoto].map((slug) => [slug, `/img/servicos/${slug}.webp`]),
+)
 
 export function pagePhoto(slug: string, kicker: string) {
   return {
