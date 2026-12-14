@@ -126,7 +126,7 @@ export function Component() {
                   to={s.href}
                   className="group flex h-full flex-col overflow-hidden rounded-[20px] bg-white transition hover:shadow-lift md:rounded-[24px]"
                 >
-                  <Photo alt="" placeholder={s.photo} className="h-[150px] w-full md:h-[170px]" />
+                  <Photo src={s.src} alt={s.alt ?? ''} placeholder={s.photo} className="h-[150px] w-full md:h-[170px]" />
                   <div className="flex flex-col gap-1.5 p-[18px] md:gap-2 md:p-6">
                     <h3 className="text-[19px] font-extrabold md:text-[21px]">{s.title}</h3>
                     <p className="text-sm leading-normal text-ink-2 md:text-[15px]">{s.text}</p>
