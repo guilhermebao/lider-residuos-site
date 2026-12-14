@@ -47,6 +47,8 @@ export const services: { title: string; text: string; href: string; photo: strin
     text: 'Caminhões, caçambas de vários volumes, munck, trituradores, moinhos, prensas e retroescavadeiras.',
     href: '/servicos#aluguel-de-equipamentos',
     photo: 'Foto: munck e caçambas',
+    src: '/img/home/guindaste.webp',
+    alt: 'Equipamento com lança elevatória em operação',
   },
 ]
 
