@@ -4,10 +4,10 @@
 /transporte-residuos-quimicos
 
 ## Title
-Transporte de resíduos químicos em BH | Líder Resíduos
+Transporte de resíduos químicos em todo o Brasil | Líder
 
 ## Meta description
-Coleta e transporte de resíduos químicos em BH, Contagem e Betim, com veículos adequados e documentação. Fale pelo WhatsApp.
+Coleta e transporte de resíduos químicos em todo o Brasil, com veículos adequados e documentação. Fale pelo WhatsApp.
 
 ## Breadcrumb
 Resíduos químicos
@@ -16,17 +16,17 @@ Resíduos químicos
 Resíduos perigosos
 
 ## H1
-Transporte de resíduos químicos em BH
+Transporte de resíduos químicos em todo o Brasil
 
 ## Lead
-Coleta e transporte de resíduos químicos com segurança, embalagem adequada e documentação para a fiscalização [CONFIRMAR licença].
+Coleta e transporte de resíduos químicos com segurança, embalagem adequada e documentação para a fiscalização.
 
 ## Intro
 ### Coleta de resíduos químicos com segurança
 
-A Líder Resíduos faz a coleta e o transporte de resíduos químicos em Belo Horizonte, Contagem, Betim e região metropolitana [CONFIRMAR licença para resíduos Classe I e transporte de produtos perigosos]. Atendemos indústrias, laboratórios, oficinas e empresas de manutenção.
+A Líder Resíduos faz a coleta e o transporte de resíduos químicos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, laboratórios, oficinas e empresas de manutenção.
 
-Resíduos químicos são classificados como perigosos e exigem cuidados em todas as etapas: embalagem adequada, identificação, veículo próprio e motorista com curso MOPP [CONFIRMAR].
+Resíduos químicos são classificados como perigosos e exigem cuidados em todas as etapas: embalagem adequada, identificação, veículo próprio e motorista com curso MOPP.
 
 Antes da coleta, identificamos o resíduo e a sua classificação. Com isso, definimos a embalagem, o transporte e o destino final, que pode ser coprocessamento, tratamento ou aterro industrial licenciado.
 
@@ -37,25 +37,25 @@ Antes da coleta, identificamos o resíduo e a sua classificação. Com isso, def
 - Óleos usados e borras oleosas
 - Produtos químicos vencidos
 - Embalagens contaminadas
-- Efluentes e resíduos de laboratório [CONFIRMAR]
+- Efluentes e resíduos de laboratório
 
 ## Como funciona
 1. **Identificação** — Você envia a lista dos resíduos e, se houver, a FISPQ dos produtos.
 2. **Classificação** — Definimos a classe, a embalagem e o destino de cada resíduo.
-3. **Coleta** — Retiramos com veículo adequado e documentação [CONFIRMAR].
-4. **Destinação** — O resíduo segue para tratamento licenciado, com CDF ao final [CONFIRMAR].
+3. **Coleta** — Retiramos com veículo adequado e documentação.
+4. **Destinação** — O resíduo segue para tratamento licenciado, com CDF ao final.
 
 ## Documentação
 ### Documentos do transporte de perigosos
 
-O transporte de resíduos químicos exige MTR, ficha de emergência e veículo identificado conforme as normas de transporte de produtos perigosos. Ao final, sua empresa recebe o CDF [CONFIRMAR todos os itens].
+O transporte de resíduos químicos exige MTR, ficha de emergência e veículo identificado conforme as normas de transporte de produtos perigosos. Ao final, sua empresa recebe o CDF.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Vocês têm licença para transportar resíduos químicos?**
-[CONFIRMAR e informar o número da licença].
+Sim. A Líder tem as licenças exigidas para o transporte de resíduos químicos e perigosos.
 
 **Preciso embalar os resíduos?**
 Orientamos a embalagem correta para cada tipo de resíduo antes da coleta.
@@ -64,7 +64,7 @@ Orientamos a embalagem correta para cada tipo de resíduo antes da coleta.
 Para coprocessamento, tratamento ou aterro industrial licenciado, conforme o tipo.
 
 **Atendem pequenos volumes?**
-[CONFIRMAR].
+Sim.
 
 ## Serviços relacionados
 - Transporte de resíduos perigosos — /transporte-residuos-perigosos

@@ -14,6 +14,7 @@ import { CitiesBlock, h2Section } from './ServicePage'
 export function Component() {
   const page = getPage('empresa')
   const mvv = page.groups.find((g) => /miss/i.test(g.title))
+  const valores = page.groups.find((g) => /valores/i.test(g.title))
   const diferenciais = page.groups.find((g) => /diferenc/i.test(g.title))
 
   return (
@@ -86,8 +87,23 @@ export function Component() {
               </ul>
             </div>
           )}
-          {page.docs && (
+          {valores && (
             <div className="flex flex-col gap-4 rounded-[24px] bg-white p-6 md:p-8">
+              <h2 className={h2Section}>{valores.title}</h2>
+              <ul className="flex flex-col gap-3">
+                {valores.items.map((item) => (
+                  <li key={item.text} className="flex items-start gap-2.5 text-base leading-relaxed text-ink-2">
+                    <Check size={18} className="mt-1 shrink-0 text-leaf" aria-hidden="true" />
+                    <span>
+                      <Rich text={item.text.replace(/^([^:]+):/, '**$1:**')} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {page.docs && (
+            <div className="flex flex-col gap-4 rounded-[24px] bg-white p-6 md:p-8 lg:col-span-2">
               <div className="flex items-center gap-3">
                 <ShieldCheck size={28} className="text-leaf" aria-hidden="true" />
                 <h2 className={h2Section}>{page.docs.title}</h2>

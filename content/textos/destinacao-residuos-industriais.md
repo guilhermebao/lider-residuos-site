@@ -4,10 +4,10 @@
 /destinacao-residuos-industriais
 
 ## Title
-Destinação de resíduos industriais em BH | Líder Resíduos
+Destinação de resíduos industriais em todo o Brasil | Líder
 
 ## Meta description
-Destinação correta de resíduos industriais em BH, Contagem e Betim: reciclagem, coprocessamento ou aterro licenciado, com MTR e CDF.
+Destinação correta de resíduos industriais em todo o Brasil: reciclagem, coprocessamento ou aterro licenciado, com MTR e CDF.
 
 ## Breadcrumb
 Destinação industrial
@@ -16,7 +16,7 @@ Destinação industrial
 Destinação de resíduos
 
 ## H1
-Destinação de resíduos industriais em BH
+Destinação de resíduos industriais e de mineração em todo o Brasil
 
 ## Lead
 Cada resíduo no destino certo, conforme a classe do material e a legislação ambiental, com comprovação para a fiscalização.
@@ -24,7 +24,7 @@ Cada resíduo no destino certo, conforme a classe do material e a legislação a
 ## Intro
 ### O destino correto para os resíduos da sua indústria
 
-A Líder Resíduos faz a destinação de resíduos industriais em Belo Horizonte, Contagem, Betim e região metropolitana. Coletamos, transportamos e encaminhamos cada material para o destino adequado.
+A Líder Resíduos faz a destinação de resíduos industriais em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Coletamos, transportamos e encaminhamos cada material para o destino adequado.
 
 A destinação depende da classe do resíduo, definida pela norma ABNT NBR 10004: Classe I (perigosos) e Classe II (não perigosos). Orientamos a sua empresa na classificação antes da coleta.
 
@@ -37,7 +37,7 @@ A empresa geradora responde pelo resíduo até o destino final. Guardar o MTR e 
 
 - Reciclagem — metais, papelão, plásticos, madeira e paletes
 - Reaproveitamento — entulho e resíduos da construção civil
-- Coprocessamento — resíduos com poder calorífico, como borras e panos contaminados [CONFIRMAR]
+- Coprocessamento — resíduos com poder calorífico, como borras e panos contaminados
 - Aterro industrial licenciado — resíduos sem possibilidade de reciclagem
 - Descaracterização — produtos vencidos, com marca ou fora de especificação
 
@@ -45,15 +45,15 @@ A empresa geradora responde pelo resíduo até o destino final. Guardar o MTR e 
 1. **Classificação** — Identificamos o tipo e a classe de cada resíduo.
 2. **Destino** — Definimos a forma de destinação mais adequada para cada material.
 3. **Coleta** — Retiramos e transportamos o resíduo com o MTR.
-4. **Comprovação** — Sua empresa recebe o CDF ao final [CONFIRMAR].
+4. **Comprovação** — Sua empresa recebe o CDF ao final.
 
 ## Documentação
 ### Certificado de destinação final (CDF)
 
-O CDF comprova o destino do resíduo para a fiscalização, auditorias e a renovação da licença ambiental [CONFIRMAR emissão e unidades de destino licenciadas].
+O CDF comprova o destino do resíduo para a fiscalização, auditorias e a renovação da licença ambiental.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é destinação final de resíduos?**
@@ -63,10 +63,10 @@ Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, San
 Sim. Por isso é importante contratar empresa que trabalhe com destinos licenciados e guardar o MTR e o CDF.
 
 **Vocês recebem resíduos perigosos?**
-[CONFIRMAR].
+Sim, com transporte e destinação adequados para resíduos Classe I.
 
 **Como sei a classe do meu resíduo?**
-Pela norma ABNT NBR 10004. Orientamos a classificação no orçamento.
+Orientamos a classificação de acordo com a norma ABNT NBR 10004.
 
 **O que é coprocessamento?**
 É o uso do resíduo como combustível ou matéria-prima em fornos de cimento, em substituição a outros insumos.

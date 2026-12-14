@@ -30,6 +30,10 @@ export function Footer() {
             <a href={company.phone.href} className="hover:text-white">
               Fixo {company.phone.display}
             </a>
+            <a href={`mailto:${company.email}`} className="hover:text-white">
+              {company.email}
+            </a>
+            <span>{company.hours}</span>
             {addressLines().map((l) => (
               <span key={l}>{l}</span>
             ))}

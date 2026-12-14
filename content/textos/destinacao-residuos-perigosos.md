@@ -4,10 +4,10 @@
 /destinacao-residuos-perigosos
 
 ## Title
-Destinação de resíduos perigosos em BH | Líder Resíduos
+Destinação de resíduos perigosos em todo o Brasil | Líder
 
 ## Meta description
-Destinação de resíduos perigosos (Classe I) em BH, Contagem e Betim: coprocessamento, tratamento ou aterro licenciado, com CDF.
+Destinação de resíduos perigosos (Classe I) em todo o Brasil: coprocessamento, tratamento ou aterro licenciado, com CDF.
 
 ## Breadcrumb
 Destinação de perigosos
@@ -16,15 +16,15 @@ Destinação de perigosos
 Resíduos perigosos
 
 ## H1
-Destinação de resíduos perigosos em BH
+Destinação de resíduos perigosos em todo o Brasil
 
 ## Lead
-Resíduos Classe I no destino correto, com transporte adequado e certificado para a fiscalização [CONFIRMAR licença].
+Resíduos Classe I no destino correto, com transporte adequado e certificado para a fiscalização.
 
 ## Intro
 ### Destino seguro para resíduos Classe I
 
-A Líder Resíduos faz a destinação de resíduos perigosos em Belo Horizonte, Contagem, Betim e região metropolitana [CONFIRMAR licença e unidades de destino parceiras]. Atendemos indústrias, oficinas, laboratórios e empresas de manutenção.
+A Líder Resíduos faz a destinação de resíduos perigosos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos indústrias, mineradoras, oficinas, laboratórios e empresas de manutenção.
 
 Resíduos perigosos não podem ir para aterro comum. Dependendo do tipo, seguem para coprocessamento em fornos de cimento, incineração, tratamento físico-químico ou aterro industrial Classe I.
 
@@ -38,21 +38,21 @@ Identificamos o resíduo, definimos o destino adequado e cuidamos do transporte,
 - Materiais contaminados: panos, estopas, EPIs e serragem
 - Embalagens de produtos químicos
 - Produtos químicos vencidos
-- Lâmpadas e baterias [CONFIRMAR]
+- Lâmpadas e baterias
 
 ## Como funciona
 1. **Classificação** — Identificamos a classe e as características de cada resíduo.
 2. **Destino** — Definimos coprocessamento, incineração, tratamento ou aterro Classe I.
-3. **Transporte** — Coletamos com veículo adequado e MTR [CONFIRMAR].
-4. **Certificado** — Sua empresa recebe o CDF da unidade de destino [CONFIRMAR].
+3. **Transporte** — Coletamos com veículo adequado e MTR.
+4. **Certificado** — Sua empresa recebe o CDF da unidade de destino.
 
 ## Documentação
 ### CDF para a licença ambiental
 
-O CDF comprova o destino do resíduo perigoso e é exigido na renovação de licenças e em auditorias [CONFIRMAR emissão].
+O CDF comprova o destino do resíduo perigoso e é exigido na renovação de licenças e em auditorias.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é coprocessamento?**
@@ -62,7 +62,7 @@ Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, San
 Só para aterro industrial Classe I licenciado, quando não houver outra forma de destinação.
 
 **Vocês têm licença para resíduos perigosos?**
-[CONFIRMAR].
+Sim. A Líder tem as licenças exigidas para resíduos perigosos (Classe I).
 
 **Como sei se o meu resíduo é perigoso?**
 Pela norma ABNT NBR 10004 e pela FISPQ do produto. Orientamos a classificação.

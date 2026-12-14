@@ -4,10 +4,10 @@
 /destinacao-residuos-da-construcao-civil
 
 ## Title
-Destinação de resíduos da construção civil em BH | Líder
+Destinação de resíduos da construção civil no Brasil | Líder
 
 ## Meta description
-Coleta, transporte e destinação de resíduos da construção civil em BH, Contagem e Betim, com caçambas e documentação. Fale no WhatsApp.
+Coleta, transporte e destinação de resíduos da construção civil em todo o Brasil, com caçambas e documentação. Fale no WhatsApp.
 
 ## Breadcrumb
 Construção civil
@@ -16,7 +16,7 @@ Construção civil
 Destinação de resíduos
 
 ## H1
-Destinação de resíduos da construção civil em BH
+Destinação de resíduos da construção civil em todo o Brasil
 
 ## Lead
 Entulho, madeira, metais e outros resíduos de obra no destino certo, com caçambas, transporte e comprovação para a prefeitura.
@@ -24,7 +24,7 @@ Entulho, madeira, metais e outros resíduos de obra no destino certo, com caçam
 ## Intro
 ### Resíduos de obra com destino correto
 
-A Líder Resíduos faz a destinação de resíduos da construção civil em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos construtoras, empreiteiras, reformas e indústrias.
+A Líder Resíduos faz a destinação de resíduos da construção civil em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos construtoras, empreiteiras, reformas e indústrias.
 
 A Resolução CONAMA 307 divide os resíduos de obra em classes: A (entulho reutilizável, como concreto e tijolo), B (recicláveis, como madeira, metal, plástico e papelão), C (sem tecnologia de reciclagem viável, como alguns tipos de gesso) e D (perigosos, como tintas e solventes). Cada classe tem um destino próprio.
 
@@ -37,8 +37,8 @@ Fornecemos caçambas para a separação na obra, fazemos o transporte dos resíd
 - Madeira, formas e paletes
 - Metais e ferragens
 - Papelão e plástico de embalagens
-- Gesso separado [CONFIRMAR]
-- Resíduos Classe D (tintas, solventes) [CONFIRMAR]
+- Gesso separado
+- Resíduos Classe D (tintas, solventes)
 
 ## Como funciona
 1. **Pedido** — Você informa o tipo de obra, os resíduos e o volume estimado.
@@ -49,10 +49,10 @@ Fornecemos caçambas para a separação na obra, fazemos o transporte dos resíd
 ## Documentação
 ### Comprovação para a prefeitura e o licenciamento
 
-Obras que precisam apresentar o Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC) ou comprovar a destinação recebem o MTR e o CDF [CONFIRMAR].
+Obras que precisam apresentar o Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC) ou comprovar a destinação recebem o MTR e o CDF.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Para onde vai o entulho?**
@@ -62,10 +62,10 @@ O entulho Classe A segue para usinas de reciclagem ou aterros de resíduos da co
 Sim, a separação por classe é exigida e reduz o custo da destinação. Ajudamos a organizar.
 
 **Vocês emitem documento para a prefeitura?**
-Sim, o MTR e o CDF [CONFIRMAR].
+Sim, o MTR e o CDF.
 
 **Recebem gesso?**
-[CONFIRMAR].
+Sim, desde que separado dos demais resíduos.
 
 ## Serviços relacionados
 - Aluguel de caçamba — /aluguel-cacamba-valor

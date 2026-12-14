@@ -4,10 +4,10 @@
 /compra-sucata-metalica
 
 ## Title
-Compra de sucata metálica em BH | Líder Resíduos
+Compra de sucata metálica em todo o Brasil | Líder Resíduos
 
 ## Meta description
-Compramos sucata metálica de empresas em BH, Contagem e Betim: ferro, aço, inox, cobre e alumínio. Coleta com caminhão e pesagem na hora.
+Compramos sucata metálica de empresas em todo o Brasil: ferro, aço, inox, cobre e alumínio. Coleta com caminhão e pesagem na hora.
 
 ## Breadcrumb
 Sucata metálica
@@ -16,7 +16,7 @@ Sucata metálica
 Compra de metais
 
 ## H1
-Compra de sucata metálica em BH
+Compra de sucata metálica em todo o Brasil
 
 ## Lead
 Ferro, aço, inox, cobre e alumínio: cotação por tipo de metal, coleta com caminhão adequado e pesagem transparente.
@@ -24,7 +24,7 @@ Ferro, aço, inox, cobre e alumínio: cotação por tipo de metal, coleta com ca
 ## Intro
 ### Venda a sucata de metal da sua empresa
 
-A Líder Resíduos faz compra de sucata metálica em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, metalúrgicas, construtoras, serralherias e empresas de manutenção.
+A Líder Resíduos faz compra de sucata metálica em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, metalúrgicas, construtoras, serralherias e empresas de manutenção.
 
 Recebemos sucata ferrosa (ferro e aço) e não ferrosa (inox, cobre, alumínio, latão e bronze). Cada metal tem cotação própria, por isso separar os materiais antes da pesagem aumenta o valor recebido.
 
@@ -44,15 +44,15 @@ Para sucata pesada ou volumosa, fazemos a retirada com caminhão com garra ou mu
 1. **Cotação** — Envie pelo WhatsApp os metais, fotos e o peso aproximado.
 2. **Proposta** — Passamos o valor do quilo de cada metal.
 3. **Coleta** — Retiramos com o caminhão adequado ou deixamos caçamba.
-4. **Pagamento** — Pesamos e pagamos [CONFIRMAR forma e prazo].
+4. **Pagamento** — Conferimos o material e o pagamento segue as condições combinadas na proposta.
 
 ## Documentação
 ### Compra com registro
 
-Cada compra gera o registro do peso e do tipo de metal [CONFIRMAR documento emitido].
+Cada compra gera o registro do peso e do tipo de metal. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Qual a diferença entre sucata ferrosa e não ferrosa?**
@@ -62,10 +62,10 @@ Ferrosa contém ferro (ferro e aço). Não ferrosa não contém ferro (cobre, al
 Sim, para empresas com geração contínua.
 
 **Qual a quantidade mínima?**
-[CONFIRMAR].
+Não há quantidade mínima.
 
 **Compram de pessoa física?**
-[CONFIRMAR].
+Não. Atendemos somente empresas.
 
 ## Serviços relacionados
 - Compra de sucata de ferro — /empresa-que-compra-sucata-ferro

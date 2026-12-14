@@ -27,7 +27,7 @@ export function Steps({ steps, layout = 'row' }: { steps: Step[]; layout?: 'row'
         ))}
       </ol>
       {/* Desktop: cards com número grande */}
-      <ol className={`hidden gap-4 md:grid ${layout === 'row' ? 'md:grid-cols-2 lg:grid-cols-4' : 'grid-cols-2 gap-3'}`}>
+      <ol className={`hidden gap-4 md:grid ${layout === 'row' ? (steps.length === 3 ? 'md:grid-cols-3' : 'md:grid-cols-2 lg:grid-cols-4') : 'grid-cols-2 gap-3'}`}>
         {steps.map((s, i) => (
           <li
             key={s.title}

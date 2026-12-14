@@ -19,12 +19,12 @@ Gestão de resíduos
 Software de gestão de resíduos
 
 ## Lead
-Coletas, volumes, destinos e documentos dos resíduos da sua empresa reunidos em um só lugar [CONFIRMAR se o software é próprio].
+Coletas, volumes, destinos e documentos dos resíduos da sua empresa reunidos em um só lugar, em um sistema próprio da Líder.
 
 ## Intro
 ### Controle dos resíduos sem planilhas soltas
 
-A Líder Resíduos oferece software de gestão de resíduos para as empresas atendidas em Belo Horizonte, Contagem, Betim e região metropolitana [CONFIRMAR nome do sistema e se é próprio ou de parceiro].
+A Líder Resíduos oferece um software próprio de gestão de resíduos para as empresas atendidas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana.
 
 Com o sistema, a sua empresa acompanha o histórico de coletas, o volume de cada tipo de resíduo, o destino dado e os documentos de cada envio, como MTR e CDF.
 
@@ -33,39 +33,39 @@ Os relatórios ajudam em auditorias, na renovação da licença ambiental, no in
 ## Lista
 ### O que o sistema reúne
 
-- Histórico de coletas por data e por unidade [CONFIRMAR]
+- Histórico de coletas por data e por unidade
 - Volume por tipo de resíduo
 - Destino de cada material
-- MTR e CDF digitalizados [CONFIRMAR]
-- Relatórios por período [CONFIRMAR]
-- Valores de venda dos recicláveis [CONFIRMAR]
+- MTR e CDF digitalizados
+- Relatórios por período
+- Valores de venda dos recicláveis
 
 ## Como funciona
 1. **Cadastro** — Cadastramos a sua empresa, as unidades e os resíduos gerados.
 2. **Registro** — Cada coleta feita pela Líder é lançada no sistema.
-3. **Acompanhamento** — Sua equipe consulta volumes, destinos e documentos [CONFIRMAR forma de acesso].
+3. **Acompanhamento** — Sua equipe consulta volumes, destinos e documentos com login e senha próprios.
 4. **Relatórios** — Você gera relatórios para auditorias e licenciamento.
 
 ## Documentação
 ### Documentos sempre à mão
 
-MTR, CDF e comprovantes de cada coleta ficam organizados por data, prontos para a fiscalização [CONFIRMAR].
+MTR, CDF e comprovantes de cada coleta ficam organizados por data, prontos para a fiscalização.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O software é cobrado à parte?**
-[CONFIRMAR].
+Sim, o software é cobrado à parte.
 
 **Posso usar o sistema sem contratar a coleta?**
-[CONFIRMAR].
+Não. O sistema é oferecido para as empresas que contratam a gestão de resíduos da Líder.
 
 **O sistema emite o MTR?**
-[CONFIRMAR].
+Sim.
 
 **Quem tem acesso?**
-[CONFIRMAR número de usuários e forma de acesso].
+Cada empresa recebe um usuário, com acesso por login e senha.
 
 ## Serviços relacionados
 - Gerenciamento de resíduos — /empresa-gerenciamento-residuos

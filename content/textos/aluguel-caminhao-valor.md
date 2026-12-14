@@ -4,10 +4,10 @@
 /aluguel-caminhao-valor
 
 ## Title
-Aluguel de caminhão em BH: roll-on, munck e mais | Líder
+Aluguel de caminhão roll-on e munck no Brasil | Líder
 
 ## Meta description
-Caminhões roll-on, munck, poliguindaste, com garra e carretas para alugar em BH, Contagem e Betim. Peça o valor pelo WhatsApp.
+Caminhões roll-on, munck, poliguindaste, com garra e carretas para alugar em todo o Brasil. Peça o valor pelo WhatsApp.
 
 ## Breadcrumb
 Aluguel de caminhão
@@ -16,7 +16,7 @@ Aluguel de caminhão
 Locação de equipamentos
 
 ## H1
-Aluguel de caminhão em BH e região
+Aluguel de caminhão em todo o Brasil
 
 ## Lead
 O caminhão certo para transportar resíduos, caçambas, contêineres e máquinas. Peça o valor para o seu serviço.
@@ -24,11 +24,11 @@ O caminhão certo para transportar resíduos, caçambas, contêineres e máquina
 ## Intro
 ### Caminhão para alugar conforme o seu serviço
 
-A Líder Resíduos faz aluguel de caminhão em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas, indústrias e obras que precisam transportar resíduos, trocar contêineres, içar máquinas ou movimentar grandes volumes.
+A Líder Resíduos faz aluguel de caminhão em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas, indústrias e obras que precisam transportar resíduos, trocar contêineres, içar máquinas ou movimentar grandes volumes.
 
-A frota inclui caminhões roll-on, munck, poliguindaste, com garra e carretas [CONFIRMAR lista atual]. Indicamos o veículo conforme o tipo de carga, o peso e o acesso ao local.
+A frota inclui caminhões roll-on, munck, poliguindaste, com garra e carretas Indicamos o veículo conforme o tipo de carga, o peso e o acesso ao local.
 
-O valor do aluguel de caminhão depende do tipo de caminhão, da distância, do tempo de uso e da carga. Com essas informações, enviamos o orçamento pelo WhatsApp [CONFIRMAR se é possível publicar valor de referência].
+O valor do aluguel de caminhão depende do tipo de caminhão, da distância, do tempo de uso e da carga. Com essas informações, enviamos o orçamento pelo WhatsApp.
 
 ## Lista
 ### Caminhões disponíveis
@@ -43,28 +43,28 @@ O valor do aluguel de caminhão depende do tipo de caminhão, da distância, do 
 1. **Serviço** — Você informa o que vai transportar, a origem, o destino e a data.
 2. **Indicação** — Indicamos o caminhão certo e passamos o valor.
 3. **Agendamento** — Confirmamos o dia e o horário do serviço.
-4. **Execução** — O caminhão vai ao local com motorista [CONFIRMAR] e faz o serviço.
+4. **Execução** — O caminhão vai ao local com motorista e faz o serviço.
 
 ## Documentação
 ### Transporte de resíduos com MTR
 
-Quando o caminhão transporta resíduos, o serviço sai com o MTR (Manifesto de Transporte de Resíduos) [CONFIRMAR].
+Quando o caminhão transporta resíduos, o serviço sai com o MTR (Manifesto de Transporte de Resíduos), emitido pela empresa geradora do resíduo.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Quanto custa alugar um caminhão?**
 Depende do tipo de caminhão, da distância, do tempo de uso e da carga. Peça o valor pelo WhatsApp.
 
 **O aluguel inclui motorista?**
-[CONFIRMAR].
+Fica a critério do cliente: com ou sem motorista.
 
 **Alugam por hora ou diária?**
-[CONFIRMAR modalidades].
+Somente por diária.
 
 **Atendem fora de BH?**
-Sim, em toda a região metropolitana. Outras cidades sob consulta.
+Sim. Atendemos todo o Brasil, com foco em BH, Contagem, Betim e região metropolitana.
 
 ## Serviços relacionados
 - Aluguel de caminhão munck — /preco-locacao-caminhao-munck

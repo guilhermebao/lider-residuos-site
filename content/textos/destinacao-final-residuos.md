@@ -4,10 +4,10 @@
 /destinacao-final-residuos
 
 ## Title
-Destinação final de resíduos em BH | Líder Resíduos
+Destinação final de resíduos em todo o Brasil | Líder
 
 ## Meta description
-Destinação final de resíduos de empresas em BH, Contagem e Betim, com transporte, unidades licenciadas e certificado de destinação.
+Destinação final de resíduos de empresas em todo o Brasil, com transporte, unidades licenciadas e certificado de destinação.
 
 ## Breadcrumb
 Destinação final
@@ -16,7 +16,7 @@ Destinação final
 Destinação de resíduos
 
 ## H1
-Destinação final de resíduos em BH
+Destinação final de resíduos em todo o Brasil
 
 ## Lead
 O descarte correto dos resíduos da sua empresa, do transporte até o certificado que comprova o destino.
@@ -24,7 +24,7 @@ O descarte correto dos resíduos da sua empresa, do transporte até o certificad
 ## Intro
 ### Descarte de resíduos com destino comprovado
 
-A Líder Resíduos faz a destinação final de resíduos em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas de todos os portes, de comércios e condomínios a indústrias.
+A Líder Resíduos faz a destinação final de resíduos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas de todos os portes, do comércio à indústria.
 
 A destinação final é a última etapa da gestão de resíduos: o material vai para reciclagem, reaproveitamento, tratamento ou aterro licenciado, conforme o tipo. A Política Nacional de Resíduos Sólidos determina essa ordem de prioridade.
 
@@ -38,21 +38,21 @@ Cuidamos do processo completo: coleta, transporte e entrega na unidade de destin
 - Resíduos da construção civil
 - Recicláveis: papelão, plástico, metais e madeira
 - Produtos para descaracterização
-- Resíduos perigosos [CONFIRMAR]
+- Resíduos perigosos
 
 ## Como funciona
 1. **Identificação** — Você informa os resíduos e o volume.
 2. **Destino** — Definimos o destino adequado para cada material.
 3. **Coleta e transporte** — Retiramos com a documentação de transporte.
-4. **Comprovação** — Sua empresa recebe o certificado de destinação [CONFIRMAR].
+4. **Comprovação** — Sua empresa recebe o certificado de destinação final.
 
 ## Documentação
 ### MTR e CDF
 
-Cada envio é registrado com o MTR, e a destinação é comprovada com o CDF [CONFIRMAR]. Guarde esses documentos: eles provam que a sua empresa cumpriu a responsabilidade sobre o resíduo.
+Cada envio é registrado com o MTR e a destinação é comprovada com o CDF. Guarde esses documentos: eles provam que a sua empresa cumpriu a responsabilidade sobre o resíduo.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que é destinação final de resíduos?**
@@ -65,7 +65,7 @@ A disposição final é o envio para aterro. A destinação inclui também recic
 Sim, especialmente se tiver licença ambiental. O CDF é o documento usado para isso.
 
 **Atendem pequenos volumes?**
-[CONFIRMAR].
+Sim.
 
 ## Serviços relacionados
 - Destinação de resíduos industriais — /destinacao-residuos-industriais

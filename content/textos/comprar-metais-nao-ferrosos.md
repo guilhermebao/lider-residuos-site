@@ -4,10 +4,10 @@
 /comprar-metais-nao-ferrosos
 
 ## Title
-Compra de metais não ferrosos em BH | Líder Resíduos
+Compra de metais não ferrosos em todo o Brasil | Líder
 
 ## Meta description
-Compramos metais não ferrosos em BH, Contagem e Betim: cobre, alumínio, latão, bronze e inox. Pesagem transparente e coleta. Cote no WhatsApp.
+Compramos metais não ferrosos em todo o Brasil: cobre, alumínio, latão, bronze e inox. Pesagem transparente e coleta. Cote no WhatsApp.
 
 ## Breadcrumb
 Metais não ferrosos
@@ -16,7 +16,7 @@ Metais não ferrosos
 Compra de metais
 
 ## H1
-Compra de metais não ferrosos em BH
+Compra de metais não ferrosos em todo o Brasil
 
 ## Lead
 Cobre, alumínio, latão, bronze e inox: os metais de maior valor na reciclagem, com cotação por tipo e coleta no seu endereço.
@@ -24,7 +24,7 @@ Cobre, alumínio, latão, bronze e inox: os metais de maior valor na reciclagem,
 ## Intro
 ### Os metais que mais valem na reciclagem
 
-A Líder Resíduos faz compra de metais não ferrosos em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, empresas de manutenção, eletricistas, serralherias e desmanches.
+A Líder Resíduos faz compra de metais não ferrosos em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, empresas de manutenção, eletricistas, serralherias e desmanches.
 
 Metais não ferrosos são os que não contêm ferro: cobre, alumínio, latão, bronze e a maioria dos aços inox. Eles não enferrujam, podem ser reciclados várias vezes e têm valor por quilo maior que o ferro.
 
@@ -38,21 +38,21 @@ Cada metal tem cotação própria. Separar os materiais antes da venda é a form
 - Latão: torneiras, registros e conexões
 - Bronze: buchas, mancais e peças
 - Inox: chapas, tubos e equipamentos
-- Chumbo e zinco [CONFIRMAR]
+- Chumbo e zinco
 
 ## Como funciona
 1. **Cotação** — Envie fotos e o peso aproximado de cada metal pelo WhatsApp.
 2. **Proposta** — Passamos o valor por quilo de cada tipo.
-3. **Coleta ou entrega** — Buscamos no seu endereço ou você entrega no pátio [CONFIRMAR].
-4. **Pagamento** — Pesamos e pagamos [CONFIRMAR forma e prazo].
+3. **Coleta** — Buscamos o material no seu endereço. Não recebemos material no pátio.
+4. **Pagamento** — Conferimos o material e o pagamento segue as condições combinadas na proposta.
 
 ## Documentação
 ### Compra com registro
 
-Cada compra gera o registro do peso e de cada metal [CONFIRMAR documento emitido].
+Cada compra gera o registro do peso e de cada metal. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **O que são metais não ferrosos?**
@@ -65,7 +65,7 @@ O latão é mais amarelado; o bronze, mais avermelhado e escuro. Confirmamos na 
 Em geral, o cobre. A cotação muda conforme o mercado.
 
 **Compram de pessoa física?**
-[CONFIRMAR].
+Não. Atendemos somente empresas.
 
 ## Serviços relacionados
 - Compra de sucata de cobre — /compra-sucata-cobre

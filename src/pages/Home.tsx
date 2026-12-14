@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { BedDouble, Building2, Factory, HardHat, Soup, UtensilsCrossed, type LucideIcon } from 'lucide-react'
+import { Factory, HardHat, Soup, UtensilsCrossed, type LucideIcon } from 'lucide-react'
 import { Seo } from '../components/Seo'
 import { Button } from '../components/ui/Button'
 import { Photo } from '../components/ui/Photo'
@@ -13,8 +13,6 @@ import { localBusinessSchema } from '../lib/schema'
 const clientIcons: Record<(typeof clients)[number]['icon'], LucideIcon> = {
   factory: Factory,
   construction: HardHat,
-  building: Building2,
-  hotel: BedDouble,
   restaurant: UtensilsCrossed,
   kitchen: Soup,
 }
@@ -35,7 +33,7 @@ export function Component() {
               Pensando a sustentabilidade para o futuro.
             </h1>
             <p className="max-w-[560px] text-base leading-relaxed text-on-forest-2 md:text-lg">
-              Retiramos, separamos e damos o destino certo aos resíduos da sua empresa, com toda a documentação
+              Realizamos a coleta, o transporte e a destinação correta dos resíduos gerados pela sua empresa, com toda a documentação
               exigida pelos órgãos ambientais.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -150,7 +148,7 @@ export function Component() {
             kicker="Como funciona"
             title={
               <>
-                Seu resíduo de volta ao ciclo<span className="hidden md:inline">, em 4 etapas</span>
+                Seu resíduo de volta ao ciclo<span className="hidden md:inline">, em {steps.length} etapas</span>
               </>
             }
           />
@@ -160,7 +158,7 @@ export function Component() {
 
       {/* Números */}
       <section className="bg-forest text-white" aria-label="Números da Líder">
-        <div className="container-site grid grid-cols-2 gap-5 py-8 md:gap-6 md:py-12 lg:grid-cols-4">
+        <div className="container-site grid grid-cols-2 gap-5 py-8 md:gap-6 md:py-12 lg:grid-cols-3">
           {stats.map((s) => (
             <div key={s.value} className="flex flex-col gap-0.5 md:gap-1">
               <span className="font-display text-[30px] font-extrabold text-sprout md:text-[40px]">{s.value}</span>
@@ -179,7 +177,7 @@ export function Component() {
       <section>
         <div className="container-site flex flex-col gap-5 py-10 md:gap-7 md:py-20">
           <SectionTitle kicker="Nossos clientes" title="Atendemos quem gera resíduo todos os dias" />
-          <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-3 lg:grid-cols-6">
+          <ul className="grid grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-3">
             {clients.map((c) => {
               const Icon = clientIcons[c.icon]
               return (
