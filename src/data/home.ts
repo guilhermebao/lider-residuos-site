@@ -16,24 +16,31 @@ export const materials = [
   { label: 'Orgânicos' },
 ]
 
-export const services = [
+// Fotos: banco gratuito Unsplash (licença Unsplash, uso comercial). Provisórias até as fotos reais da Líder.
+export const services: { title: string; text: string; href: string; photo: string; src?: string; alt?: string }[] = [
   {
     title: 'Coleta e destinação',
     text: 'Resíduos industriais, da construção civil e de cozinhas industriais. Implantação de coleta seletiva.',
     href: '/empresa-coleta-residuos-industriais',
     photo: 'Foto: fardos de papelão prensado',
+    src: '/img/home/fardos-papelao.webp',
+    alt: 'Fardos de papelão prensado sobre paletes',
   },
   {
     title: 'Comércio de recicláveis',
     text: 'Compra e venda de sucata metálica e não ferrosa, papelão e plásticos, além de reciclagem de madeira.',
     href: '/comercio-reciclagem',
     photo: 'Foto: sucata separada no pátio',
+    src: '/img/home/sucata-escavadeira.webp',
+    alt: 'Escavadeira com garra movimentando sucata metálica em pátio de reciclagem',
   },
   {
     title: 'Destinação especializada',
     text: 'Tambores, bombonas, coprocessamento, big bags, desmobilização e descaracterização.',
     href: '/destinacao-residuos-industriais',
     photo: 'Foto: equipe com EPI na triagem',
+    src: '/img/home/latas-aluminio.webp',
+    alt: 'Fardo de latas de alumínio prensadas para reciclagem',
   },
   {
     title: 'Equipamentos e locação',
