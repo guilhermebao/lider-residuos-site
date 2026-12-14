@@ -1,9 +1,9 @@
 import type { LinkItem as ServiceLink, Step } from '../content/types'
 
 export const homeSeo = {
-  title: 'Líder Resíduos | Coleta e Gestão de Resíduos em BH, Contagem e Betim',
+  title: 'Líder Resíduos | Coleta e Gestão de Resíduos em todo o Brasil',
   description:
-    'Coleta, transporte, destinação e comércio de recicláveis para empresas em Belo Horizonte, Contagem, Betim e região. MTR e certificado de destinação. Peça seu orçamento.',
+    'Coleta, transporte, destinação e comércio de recicláveis para empresas em todo o Brasil. MTR e certificado de destinação. Peça seu orçamento.',
 }
 
 export const materials = [
@@ -31,7 +31,7 @@ export const services = [
   },
   {
     title: 'Destinação especializada',
-    text: 'Tambores, bombonas, coprocessamento, incineração, big bags, desmobilização e descaracterização.',
+    text: 'Tambores, bombonas, coprocessamento, big bags, desmobilização e descaracterização.',
     href: '/destinacao-residuos-industriais',
     photo: 'Foto: equipe com EPI na triagem',
   },
@@ -45,25 +45,22 @@ export const services = [
 
 export const steps: Step[] = [
   { title: 'Coleta', text: 'Retiramos no seu endereço, com frota própria e equipe treinada.' },
-  { title: 'Triagem', text: 'Separação e prensagem na nossa estrutura de 3.000 m².' },
-  { title: 'Reciclagem', text: 'Envio para indústrias de reciclagem licenciadas.' },
-  { title: 'Comprovação', text: 'Você recebe MTR e certificado de destinação final.' },
+  { title: 'Destinação', text: 'Reciclagem dos resíduos recicláveis e destinação ambientalmente adequada dos não recicláveis.' },
+  { title: 'Comprovação', text: 'Rastreabilidade completa do processo, com o Manifesto de Transporte de Resíduos (MTR) e o Certificado de Destinação Final (CDF).' },
 ]
 
-// ATENÇÃO: números ilustrativos — substituir pelos dados reais da Líder (pendência com o cliente)
+// Números confirmados pelo cliente em 12/2026
 export const stats = [
-  { value: '3.000 m²', label: 'de estrutura própria' },
-  { value: '450 t', label: 'de resíduos destinados por mês' },
+  { value: '16.000 m²', label: 'de estrutura própria' },
+  { value: '400 t', label: 'de resíduos destinados por mês' },
   { value: '15 anos', label: 'atendendo empresas em Minas' },
-  { value: '92%', label: 'desviado de aterro' },
 ]
-export const statsAreIllustrative = true
+export const statsAreIllustrative = false
 
 export const clients = [
-  { icon: 'factory', name: 'Indústrias', text: 'Sucata, papelão, plástico e resíduos de processo' },
+  { icon: 'factory', name: 'Indústrias', text: 'Sucata ferrosa e não ferrosa, papelão, plástico e resíduos de processo' },
   { icon: 'construction', name: 'Construção civil', text: 'Entulho, madeira, metais e caçambas' },
   { icon: 'building', name: 'Condomínios', text: 'Coleta seletiva e recicláveis do dia a dia' },
-  { icon: 'hotel', name: 'Hotéis e clubes', text: 'Recicláveis, vidro e orgânicos' },
   { icon: 'restaurant', name: 'Restaurantes', text: 'Orgânicos, óleo, vidro e embalagens' },
   { icon: 'kitchen', name: 'Cozinhas industriais', text: 'Grandes volumes de orgânicos e embalagens' },
 ] as const

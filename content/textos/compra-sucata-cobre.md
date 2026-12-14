@@ -4,10 +4,10 @@
 /compra-sucata-cobre
 
 ## Title
-Compra de sucata de cobre em BH | Líder Resíduos
+Compra de sucata de cobre em todo o Brasil | Líder Resíduos
 
 ## Meta description
-Compramos sucata de cobre em BH, Contagem e Betim: fios, cabos, tubos e cobre misto. Pesagem transparente e coleta no local. Cote no WhatsApp.
+Compramos sucata de cobre em todo o Brasil: fios, cabos, tubos e cobre misto. Pesagem transparente e coleta no local. Cote no WhatsApp.
 
 ## Breadcrumb
 Sucata de cobre
@@ -16,7 +16,7 @@ Sucata de cobre
 Compra de metais
 
 ## H1
-Compra de sucata de cobre em BH
+Compra de sucata de cobre em todo o Brasil
 
 ## Lead
 Fios, cabos, tubos e cobre misto: cotação conforme o mercado, pesagem transparente e coleta no seu endereço.
@@ -24,11 +24,11 @@ Fios, cabos, tubos e cobre misto: cotação conforme o mercado, pesagem transpar
 ## Intro
 ### Venda seu cobre para uma empresa de BH
 
-A Líder Resíduos faz compra de sucata de cobre em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, construtoras, eletricistas, empresas de manutenção e desmanches.
+A Líder Resíduos faz compra de sucata de cobre em todo o Brasil. Compramos de indústrias, construtoras, eletricistas, empresas de manutenção e desmanches.
 
 O valor do quilo segue a cotação do cobre no mercado e muda conforme o tipo, a limpeza e o volume. Cobre separado e sem capa vale mais que o misto, por isso orientamos a separação antes da pesagem.
 
-Coletamos o material no seu endereço ou recebemos no nosso pátio [CONFIRMAR endereço de recebimento], com pesagem na frente do vendedor e pagamento combinado no orçamento.
+Coletamos o material no seu endereço, com pesagem na frente do vendedor e pagamento combinado no orçamento. Não recebemos material no pátio.
 
 ## Lista
 ### Tipos de cobre que compramos
@@ -37,19 +37,19 @@ Coletamos o material no seu endereço ou recebemos no nosso pátio [CONFIRMAR en
 - Cobre misto e cobre de segunda
 - Fios e cabos encapados
 - Tubos e conexões de cobre
-- Motores e bobinas com cobre [CONFIRMAR]
+- Motores e bobinas com cobre
 - Latão e bronze
 
 ## Como funciona
 1. **Cotação** — Envie pelo WhatsApp o tipo, uma foto e o peso aproximado.
 2. **Proposta** — Passamos a cotação do dia.
 3. **Coleta ou entrega** — Buscamos no seu endereço ou você entrega no pátio.
-4. **Pagamento** — Pesamos o material e fazemos o pagamento [CONFIRMAR forma e prazo].
+4. **Pagamento** — Conferimos o material e o pagamento segue as condições combinadas na proposta.
 
 ## Documentação
 ### Compra com registro
 
-Cada compra gera o registro do peso e do tipo de material [CONFIRMAR documento emitido e documentos exigidos do vendedor].
+Cada compra gera o registro do peso e do tipo de material. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
 Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
@@ -62,10 +62,10 @@ A cotação muda todos os dias. Peça o valor atualizado pelo WhatsApp.
 Não é obrigatório, mas o fio descascado tem preço maior.
 
 **Compram de pessoa física?**
-[CONFIRMAR e informar documentos exigidos].
+Não. Atendemos somente empresas.
 
 **Qual a quantidade mínima?**
-[CONFIRMAR].
+Não há quantidade mínima.
 
 **Compram latão e bronze?**
 Sim, junto com outros metais não ferrosos.

@@ -4,10 +4,10 @@
 /preco-locacao-caminhao-munck
 
 ## Title
-Aluguel de caminhão munck em BH | Líder Resíduos
+Aluguel de caminhão munck em todo o Brasil | Líder Resíduos
 
 ## Meta description
-Locação de caminhão munck para içar e transportar máquinas, contêineres e cargas pesadas em BH, Contagem e Betim. Peça o preço no WhatsApp.
+Locação de caminhão munck para içar e transportar máquinas, contêineres e cargas pesadas em todo o Brasil. Peça o preço no WhatsApp.
 
 ## Breadcrumb
 Caminhão munck
@@ -16,10 +16,10 @@ Caminhão munck
 Locação de equipamentos
 
 ## H1
-Aluguel de caminhão munck em BH e região
+Aluguel de caminhão munck em todo o Brasil
 
 ## Lead
-Içamento e transporte de máquinas, contêineres e cargas pesadas com caminhão munck e operador [CONFIRMAR].
+Içamento e transporte de máquinas, contêineres e cargas pesadas com caminhão munck e operador.
 
 ## Intro
 ### Caminhão munck para içar e transportar
@@ -28,7 +28,7 @@ A Líder Resíduos faz locação de caminhão munck em Belo Horizonte, Contagem,
 
 O caminhão munck tem um guindaste articulado que levanta, posiciona e transporta cargas pesadas. É usado para remover contêineres, carregar máquinas, mudar equipamentos de lugar e retirar sucata volumosa.
 
-O preço da locação de caminhão munck depende da capacidade do guindaste, da distância, do tempo de uso e da carga. Envie essas informações pelo WhatsApp para receber o orçamento [CONFIRMAR capacidade dos caminhões e se é possível publicar valor de referência].
+O preço da locação de caminhão munck depende da capacidade do guindaste, da distância, do tempo de uso e da carga. Envie essas informações pelo WhatsApp para receber o orçamento.
 
 ## Lista
 ### Serviços com caminhão munck
@@ -37,21 +37,21 @@ O preço da locação de caminhão munck depende da capacidade do guindaste, da 
 - Carga e transporte de máquinas e equipamentos
 - Içamento de peças e estruturas
 - Retirada de sucata pesada
-- Mudança industrial [CONFIRMAR]
+- Mudança industrial
 
 ## Como funciona
 1. **Serviço** — Você informa a carga, o peso, a origem e o destino.
 2. **Orçamento** — Indicamos o munck adequado e passamos o preço.
 3. **Agendamento** — Confirmamos a data e o horário.
-4. **Execução** — O serviço é feito com operador habilitado [CONFIRMAR].
+4. **Execução** — O serviço é feito com operador habilitado e devidamente capacitado.
 
 ## Documentação
 ### Transporte com documentação
 
-Quando a carga é resíduo ou sucata, o transporte sai com o MTR [CONFIRMAR].
+Toda carga de resíduo ou sucata sai com o MTR.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Atendimento em todo o território nacional
 
 ## FAQ
 **Quanto custa a locação de caminhão munck?**
@@ -61,10 +61,10 @@ Depende da capacidade, da distância, do tempo de uso e da carga. Peça o preço
 Depende do tamanho do contêiner e da distância. Informe os dados e enviamos o valor.
 
 **Qual a capacidade do munck?**
-[CONFIRMAR].
+Indicamos a capacidade de acordo com a necessidade do cliente.
 
 **O aluguel inclui operador?**
-[CONFIRMAR].
+Sim, o serviço é feito com operador habilitado e capacitado.
 
 ## Serviços relacionados
 - Aluguel de caminhão — /aluguel-caminhao-valor

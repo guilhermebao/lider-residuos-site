@@ -4,10 +4,10 @@
 /transporte-residuos
 
 ## Title
-Transporte de resíduos em BH | Líder Resíduos
+Transporte de resíduos em todo o Brasil | Líder Resíduos
 
 ## Meta description
-Transporte de resíduos industriais e da construção em BH, Contagem e Betim, com frota própria e MTR. Peça orçamento pelo WhatsApp.
+Transporte de resíduos industriais e da construção em todo o Brasil, com frota própria e MTR. Peça orçamento pelo WhatsApp.
 
 ## Breadcrumb
 Transporte de resíduos
@@ -16,7 +16,7 @@ Transporte de resíduos
 Coleta e transporte
 
 ## H1
-Transporte de resíduos em BH e região
+Transporte de resíduos em todo o Brasil
 
 ## Lead
 Levamos o resíduo da sua empresa até a reciclagem ou a destinação licenciada, com o caminhão certo e a documentação em dia.
@@ -24,7 +24,7 @@ Levamos o resíduo da sua empresa até a reciclagem ou a destinação licenciada
 ## Intro
 ### Transporte de resíduos com frota própria
 
-A Líder Resíduos faz o transporte de resíduos de empresas, indústrias e obras em Belo Horizonte, Contagem, Betim e região metropolitana. Retiramos o material no seu endereço e levamos até o destino correto.
+A Líder Resíduos faz o transporte de resíduos de empresas, indústrias e obras em todo o Brasil. Retiramos o material no seu endereço e levamos até o destino correto.
 
 Escolhemos o veículo conforme o tipo e o volume do resíduo: caminhões roll-on, munck, poliguindaste, com garra e carretas, além de caçambas de vários tamanhos.
 
@@ -36,7 +36,7 @@ O gerador do resíduo responde por ele até a destinação final. Por isso, cont
 - Resíduos industriais não perigosos (Classe II)
 - Resíduos da construção civil e entulho
 - Sucata metálica e recicláveis
-- Resíduos perigosos e químicos (Classe I) [CONFIRMAR licença e motoristas com MOPP]
+- Resíduos perigosos e químicos (Classe I), com licença e motoristas com curso MOPP
 
 ## Como funciona
 1. **Pedido** — Você informa o tipo de resíduo, o volume e o endereço.
@@ -47,20 +47,20 @@ O gerador do resíduo responde por ele até a destinação final. Por isso, cont
 ## Documentação
 ### MTR e CDF
 
-Cada transporte sai com o MTR emitido no sistema do órgão ambiental, e a destinação é comprovada com o CDF [CONFIRMAR]. Assim a sua empresa fica em dia com a fiscalização.
+Cada transporte sai com o MTR emitido no sistema do órgão ambiental e a destinação é comprovada com o CDF. Assim a sua empresa fica em dia com a fiscalização.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Atendimento em todo o território nacional
 
 ## FAQ
 **Quem emite o MTR?**
-O gerador, o transportador e o destinador participam do registro. Ajudamos a sua empresa no preenchimento [CONFIRMAR].
+O MTR é emitido pelo gerador, que vincula o transportador e o destinador no registro. Ajudamos a sua empresa no preenchimento.
 
 **Fazem transporte avulso?**
 Sim, além de contratos com coletas programadas.
 
 **Transportam resíduos perigosos?**
-[CONFIRMAR].
+Sim, com licença e motoristas com curso MOPP.
 
 **Qual caminhão vou precisar?**
 Depende do tipo e do volume do resíduo. Indicamos no orçamento.

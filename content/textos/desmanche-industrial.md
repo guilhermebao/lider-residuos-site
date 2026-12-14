@@ -4,10 +4,10 @@
 /desmanche-industrial
 
 ## Title
-Desmanche industrial e desmobilização em BH | Líder Resíduos
+Desmanche industrial e desmobilização no Brasil | Líder
 
 ## Meta description
-Desmanche industrial em BH, Contagem e Betim: desmontagem de galpões, linhas de produção e estruturas, com compra da sucata. Fale no WhatsApp.
+Desmanche industrial em todo o Brasil: desmontagem de galpões, linhas de produção e estruturas, com compra da sucata. Fale no WhatsApp.
 
 ## Breadcrumb
 Desmanche industrial
@@ -16,7 +16,7 @@ Desmanche industrial
 Desmanche industrial
 
 ## H1
-Desmanche industrial em BH e região
+Desmanche industrial em todo o Brasil
 
 ## Lead
 Desmontamos estruturas, linhas de produção e instalações inteiras, retiramos tudo e compramos a sucata industrial.
@@ -24,7 +24,7 @@ Desmontamos estruturas, linhas de produção e instalações inteiras, retiramos
 ## Intro
 ### Desmobilização de fábricas, galpões e linhas de produção
 
-A Líder Resíduos faz desmanche industrial em Belo Horizonte, Contagem, Betim e região metropolitana. Atendemos empresas que vão fechar ou mudar uma unidade, trocar uma linha de produção ou liberar um galpão.
+A Líder Resíduos faz desmanche industrial em todo o Brasil. Atendemos empresas que vão fechar ou mudar uma unidade, trocar uma linha de produção ou liberar um galpão.
 
 O serviço vai além de uma máquina: inclui estruturas metálicas, coberturas, tubulações, cabeamento e equipamentos. Planejamos a desmontagem por etapas, para o local ficar livre no prazo combinado.
 
@@ -42,13 +42,13 @@ Toda a sucata industrial é separada por tipo e comprada pela Líder. Os resídu
 ## Como funciona
 1. **Visita técnica** — Levantamos o que será desmontado e as condições do local.
 2. **Plano e proposta** — Definimos etapas, prazo e valor, considerando a sucata.
-3. **Desmontagem** — Executamos o desmanche com equipe e caminhões próprios [CONFIRMAR responsável técnico e segurança].
+3. **Desmontagem** — Executamos o desmanche com equipe e caminhões próprios.
 4. **Limpeza e destinação** — Retiramos tudo e destinamos cada material.
 
 ## Documentação
 ### Documentação do desmanche
 
-Os materiais retirados saem com documentação de transporte e destinação [CONFIRMAR documentos emitidos e ART, se aplicável].
+Os materiais retirados saem com documentação de transporte e destinação. O MTR é emitido pela sua empresa, como geradora.
 
 ## Cidades atendidas
 Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.

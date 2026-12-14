@@ -4,10 +4,10 @@
 /comercio-reciclagem
 
 ## Title
-Comércio de recicláveis em BH | Líder Resíduos
+Comércio de recicláveis em todo o Brasil | Líder Resíduos
 
 ## Meta description
-Compramos recicláveis de empresas em BH, Contagem e Betim: papelão, plástico, metais, paletes e big bags. Coleta no local. Cote no WhatsApp.
+Compramos recicláveis de empresas em todo o Brasil: papelão, plástico, metais, paletes e big bags. Coleta no local. Cote no WhatsApp.
 
 ## Breadcrumb
 Comércio de recicláveis
@@ -16,7 +16,7 @@ Comércio de recicláveis
 Compra de recicláveis
 
 ## H1
-Comércio de recicláveis em BH
+Comércio de recicláveis em todo o Brasil
 
 ## Lead
 Papelão, plástico, metais, paletes e outros materiais: compramos os recicláveis da sua empresa e buscamos no seu endereço.
@@ -24,13 +24,12 @@ Papelão, plástico, metais, paletes e outros materiais: compramos os recicláve
 ## Intro
 ### Um comprador para todos os recicláveis da sua empresa
 
-A Líder Resíduos atua no comércio de recicláveis em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, supermercados, centros de distribuição, condomínios e comércios.
+A Líder Resíduos atua no comércio de recicláveis em todo o Brasil. Compramos de indústrias, supermercados, centros de distribuição, condomínios e comércios.
 
 Em vez de negociar cada material com um comprador diferente, sua empresa vende tudo para a Líder: papelão, plástico, sucata metálica, paletes, big bags e sucata eletrônica.
 
 A separação por tipo aumenta o valor de cada material. Orientamos a sua equipe e, para grandes volumes, alugamos prensa enfardadeira, moinho e caçambas.
 
-[CONFIRMAR se a Líder também vende material reciclado; se sim, incluir um parágrafo sobre venda]
 
 ## Lista
 ### Recicláveis que compramos
@@ -46,15 +45,15 @@ A separação por tipo aumenta o valor de cada material. Orientamos a sua equipe
 1. **Cotação** — Envie pelo WhatsApp os materiais, fotos e o volume aproximado.
 2. **Proposta** — Passamos o valor de cada material.
 3. **Coleta** — Buscamos no seu endereço, de forma avulsa ou programada.
-4. **Pagamento** — Pesamos e pagamos [CONFIRMAR forma e prazo].
+4. **Pagamento** — Conferimos o material e o pagamento segue as condições combinadas na proposta.
 
 ## Documentação
 ### Registro para os controles da sua empresa
 
-Cada coleta gera o registro dos materiais e do peso, útil para relatórios de reciclagem e sustentabilidade [CONFIRMAR documento emitido].
+Cada coleta gera o registro dos materiais e do peso, útil para relatórios de reciclagem e sustentabilidade. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Atendimento em todo o território nacional
 
 ## FAQ
 **Vocês compram vários materiais na mesma coleta?**
@@ -64,10 +63,10 @@ Sim. Recolhemos papelão, plástico e metais juntos, separados por tipo.
 Sim, semanal, quinzenal ou mensal.
 
 **Qual o volume mínimo?**
-[CONFIRMAR].
+Não há volume mínimo.
 
 **Vocês vendem material reciclado?**
-[CONFIRMAR].
+Não. A Líder compra recicláveis, mas não vende material reciclado.
 
 ## Serviços relacionados
 - Compra e venda de sucata de papelão — /compra-venda-sucata-papelao

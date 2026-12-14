@@ -2,7 +2,7 @@
 
 export const company = {
   name: 'Líder Resíduos',
-  tagline: 'Coleta, transporte, destinação e comércio de recicláveis em BH e região.',
+  tagline: 'Coleta, transporte, destinação e comércio de recicláveis em todo o Brasil.',
   serviceArea: 'Atendemos empresas de todo o Brasil',
   phone: { display: '(31) 3531-3197', href: 'tel:+553135313197', e164: '+55-31-3531-3197' },
   whatsapp: {
@@ -11,13 +11,15 @@ export const company = {
   },
   address: {
     street: 'Av. Ivair Nogueira do Pinho, 256',
-    // TODO: confirmar bairro e CEP com o cliente
+    // TODO: bairro e CEP divergentes nos documentos do cliente (Monte Verde 32653-636 × Estância do Sereno 32657-500)
     district: '',
     city: 'Betim',
     state: 'MG',
     zip: '',
   },
-  areaServed: ['Belo Horizonte', 'Contagem', 'Betim', 'Região Metropolitana de Belo Horizonte'],
+  areaServed: ['Brasil'],
+  email: 'comercial@liderresiduos.com.br',
+  hours: 'Das 8h às 17h',
 } as const
 
 /** Endereço em até 3 linhas, sem campos vazios: rua · bairro · cidade/UF · CEP */

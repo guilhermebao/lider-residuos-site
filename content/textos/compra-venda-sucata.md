@@ -4,10 +4,10 @@
 /compra-venda-sucata
 
 ## Title
-Compra e venda de sucata em BH | Líder Resíduos
+Compra e venda de sucata em todo o Brasil | Líder Resíduos
 
 ## Meta description
-Compra e venda de sucata em BH, Contagem e Betim: ferro, inox, cobre, alumínio e recicláveis. Pesagem transparente e coleta. Cote no WhatsApp.
+Compra e venda de sucata em todo o Brasil: ferro, inox, cobre, alumínio e recicláveis. Pesagem transparente e coleta. Cote no WhatsApp.
 
 ## Breadcrumb
 Compra de sucata
@@ -16,7 +16,7 @@ Compra de sucata
 Compra de sucata
 
 ## H1
-Compra e venda de sucata em BH
+Compra e venda de sucata em todo o Brasil
 
 ## Lead
 Ferro, inox, cobre, alumínio e outros materiais: cotação rápida, pesagem transparente e coleta no seu endereço.
@@ -24,11 +24,11 @@ Ferro, inox, cobre, alumínio e outros materiais: cotação rápida, pesagem tra
 ## Intro
 ### Um comprador de sucata para todos os metais
 
-A Líder Resíduos trabalha com compra e venda de sucata em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, construtoras, serralherias, oficinas, empresas de manutenção e desmanches.
+A Líder Resíduos trabalha com compra e venda de sucata em todo o Brasil. Compramos de indústrias, mineradoras, construtoras, serralherias, oficinas, empresas de manutenção e desmanches.
 
 Recebemos sucata ferrosa (ferro e aço) e não ferrosa (cobre, alumínio, inox, latão e bronze), além de recicláveis como papelão e plástico. Separar os materiais por tipo antes da venda aumenta o valor recebido.
 
-Fazemos a coleta no seu endereço, com caminhão com garra para sucata pesada, ou recebemos no pátio [CONFIRMAR endereço de recebimento]. A pesagem é feita na frente do vendedor e o pagamento segue o combinado na cotação.
+Fazemos a coleta no seu endereço, com caminhão com garra para sucata pesada. Não recebemos material no pátio. O pagamento segue o combinado na cotação.
 
 ## Lista
 ### Sucatas que compramos
@@ -45,28 +45,28 @@ Fazemos a coleta no seu endereço, com caminhão com garra para sucata pesada, o
 1. **Cotação** — Envie pelo WhatsApp o tipo de sucata, fotos e o peso aproximado.
 2. **Proposta** — Passamos o valor por quilo de cada material.
 3. **Coleta ou entrega** — Buscamos no seu endereço ou você entrega no pátio.
-4. **Pagamento** — Pesamos e pagamos [CONFIRMAR forma e prazo].
+4. **Pagamento** — Conferimos o material e o pagamento segue as condições combinadas na proposta.
 
 ## Documentação
 ### Compra com registro
 
-Cada compra gera o registro do peso e do material [CONFIRMAR documento emitido e documentos exigidos do vendedor].
+Cada compra gera o registro do peso e do material. A nota fiscal e o MTR são emitidos pela sua empresa, como geradora do material.
 
 ## Cidades atendidas
-Belo Horizonte, Contagem, Betim e região metropolitana: Nova Lima, Sabará, Santa Luzia, Ribeirão das Neves, Vespasiano e Lagoa Santa.
+Atendimento em todo o território nacional
 
 ## FAQ
 **Qual metal vale mais?**
 Em geral, cobre e alumínio valem mais por quilo que ferro e aço. A cotação muda conforme o mercado.
 
 **Vocês buscam a sucata?**
-Sim, em BH e região metropolitana [CONFIRMAR volume mínimo].
+Sim, em todo o Brasil e sem volume mínimo.
 
 **Compram latinha?**
-Sim, junto com outras sucatas de alumínio [CONFIRMAR volume mínimo].
+Sim, junto com outras sucatas de alumínio, sem volume mínimo.
 
 **Compram de pessoa física?**
-[CONFIRMAR].
+Não. Atendemos somente empresas.
 
 ## Serviços relacionados
 - Compra de sucata metálica — /compra-sucata-metalica

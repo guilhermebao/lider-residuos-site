@@ -78,7 +78,13 @@ export function Component() {
                 <span className="flex flex-col gap-0.5">
                   <span className="text-[13px] font-semibold text-ink-muted">E-mail</span>
                   <span className="text-base font-semibold">
-                    <Rich text={email} />
+                    {email.includes('@') && !email.includes('[') ? (
+                      <a href={`mailto:${email}`} className="text-forest underline-offset-2 hover:underline">
+                        {email}
+                      </a>
+                    ) : (
+                      <Rich text={email} />
+                    )}
                   </span>
                 </span>
               </div>
