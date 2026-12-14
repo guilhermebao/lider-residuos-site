@@ -33,7 +33,7 @@ export function PageHero({ breadcrumb, kicker, title, lead, actions, photo }: Pr
               src={photo.src}
               alt={photo.alt}
               placeholder={photo.placeholder}
-              className="h-[220px] w-full rounded-[20px] md:h-[340px] md:rounded-[24px] lg:flex-[1_1_380px]"
+              className="h-[220px] w-full min-w-0 rounded-[20px] md:h-[340px] md:rounded-[24px] lg:flex-[1_1_380px]"
             />
           )}
         </div>
