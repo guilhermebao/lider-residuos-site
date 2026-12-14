@@ -18,6 +18,8 @@ const byKicker: Record<string, string> = {
 const withPhoto = new Set<string>([
   'empresa-coleta-residuos-industriais',
   'transporte-residuos',
+  'compra-sucata-cobre',
+  'empresa-que-compra-sucata-aluminio',
 ])
 
 const srcBySlug: Record<string, string> = Object.fromEntries(
