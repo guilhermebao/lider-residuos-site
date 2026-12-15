@@ -36,7 +36,7 @@ Para agilizar o orçamento, informe o tipo de material, o volume aproximado e o 
 - WhatsApp: (31) 99149-0544
 - Telefone: (31) 3531-3197
 - E-mail: comercial@liderresiduos.com.br
-- Endereço: Av. Ivair Nogueira do Pinho, 256, Betim/MG [CONFIRMAR bairro e CEP: este documento informa Estância do Sereno, CEP 32657-500, e o de Empresa, Monte Verde, CEP 32653-636]
+- Endereço: Av. Ivair Nogueira do Pinho, 256, Monte Verde, Betim/MG, CEP 32653-636
 - Horário: das 8h às 17h
 
 ### Formulário

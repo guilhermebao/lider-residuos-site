@@ -11,11 +11,10 @@ export const company = {
   },
   address: {
     street: 'Av. Ivair Nogueira do Pinho, 256',
-    // TODO: bairro e CEP divergentes nos documentos do cliente (Monte Verde 32653-636 × Estância do Sereno 32657-500)
-    district: '',
+    district: 'Monte Verde',
     city: 'Betim',
     state: 'MG',
-    zip: '',
+    zip: '32653-636',
   },
   areaServed: ['Belo Horizonte', 'Contagem', 'Betim', 'Brasil'],
   email: 'comercial@liderresiduos.com.br',

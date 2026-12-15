@@ -28,7 +28,7 @@ Ajudamos empresas de todo o Brasil a dar o destino adequado aos seus resíduos e
 
 A Líder Resíduos é uma empresa mineira especializada em coleta, transporte e destinação de resíduos, compra de materiais recicláveis e aluguel de equipamentos. Atendemos empresas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana.
 
-[CONFIRMAR ano de fundação e história: como a empresa começou, quem fundou e como cresceu]
+A empresa foi fundada por Noé José de Oliveira Neto.
 
 Nossa sede, com 16.000 m², fica na Av. Ivair Nogueira do Pinho, 256, em Betim, e contamos com frota própria de caminhões e equipamentos.
 
@@ -64,7 +64,7 @@ Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Onde fica a Líder Resíduos?**
-Na Av. Ivair Nogueira do Pinho, 256, em Betim/MG [CONFIRMAR bairro e CEP: este documento informa Monte Verde, CEP 32653-636, e o de Contato, Estância do Sereno, CEP 32657-500].
+Na Av. Ivair Nogueira do Pinho, 256, Monte Verde, Betim/MG, CEP 32653-636.
 
 **Qual o horário de atendimento?**
 Das 8h às 17h.
