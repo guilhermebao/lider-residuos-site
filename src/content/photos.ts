@@ -36,7 +36,6 @@ const withPhoto = new Set<string>([
   'aluguel-moinho-plastico',
   'aluguel-retroescavadeira-preco',
   'preco-locacao-caminhao-munck',
-  'aluguel-prensa-enfardadeira-reciclagem',
 ])
 
 const srcBySlug: Record<string, string> = Object.fromEntries(
