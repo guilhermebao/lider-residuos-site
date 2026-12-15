@@ -8,10 +8,11 @@ import { getPage } from '../content'
 import { pageSchemas } from '../lib/schema'
 import { CitiesBlock, IntroBlock, h2Section } from './ServicePage'
 
+// Reaproveita as fotos das páginas de serviço de cada grupo
 const groupPhotos = [
-  'Foto: caminhão da Líder com caçamba',
-  'Foto: fardos e sucata separada',
-  'Foto: munck e caçambas',
+  { src: '/img/servicos/empresa-coleta-residuos-industriais.webp', alt: 'Caçamba com resíduos para coleta', placeholder: 'Foto: caminhão da Líder com caçamba' },
+  { src: '/img/servicos/compra-sucata-metalica.webp', alt: 'Sucata metálica separada para venda', placeholder: 'Foto: fardos e sucata separada' },
+  { src: '/img/servicos/preco-locacao-caminhao-munck.webp', alt: 'Caminhão munck erguendo um contêiner', placeholder: 'Foto: munck e caçambas' },
 ]
 
 export function slugify(text: string) {
@@ -49,7 +50,11 @@ export function Component() {
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
             {big.map((g, i) => (
               <div key={g.title} id={slugify(g.title)} className="flex scroll-mt-4 flex-col overflow-hidden rounded-[24px] bg-white">
-                <Photo alt="" placeholder={groupPhotos[i] ?? 'Foto: operação da Líder'} className="h-[160px] w-full md:h-[180px]" />
+                <Photo
+                  src={groupPhotos[i]?.src}
+                  alt={groupPhotos[i]?.alt ?? ''}
+                  placeholder={groupPhotos[i]?.placeholder ?? 'Foto: operação da Líder'}
+                  className="h-[160px] w-full md:h-[180px]" />
                 <div className="flex flex-col gap-1.5 p-6">
                   <h2 className="mb-1.5 text-[22px] font-extrabold md:text-2xl">{g.title}</h2>
                   <ul>
