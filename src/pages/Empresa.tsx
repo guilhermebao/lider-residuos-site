@@ -38,9 +38,10 @@ export function Component() {
       <section>
         <div className="container-site flex flex-col gap-8 py-10 md:py-[72px] lg:flex-row lg:items-center lg:gap-12">
           <Photo
-            alt="Galpão da Líder Resíduos"
+            src="/img/empresa/galpao-triagem.webp"
+            alt="Trabalhador com EPI em galpão de triagem de recicláveis"
             placeholder="Foto: galpão / triagem / prensa"
-            className="h-[240px] w-full rounded-[24px] md:h-[420px] lg:flex-[1_1_420px]"
+            className="h-[240px] w-full min-w-0 rounded-[24px] md:h-[420px] lg:flex-[1_1_420px]"
           />
           <div className="flex flex-col gap-4 lg:flex-[1_1_480px]">
             <span className="kicker">{page.intro.title}</span>
