@@ -22,6 +22,7 @@ const withPhoto = new Set<string>([
   'empresa-que-compra-sucata-aluminio',
   'compra-sucata-aco-inox',
   'empresa-que-compra-sucata-ferro',
+  'comprar-metais-nao-ferrosos',
 ])
 
 const srcBySlug: Record<string, string> = Object.fromEntries(
