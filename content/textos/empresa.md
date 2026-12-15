@@ -24,11 +24,9 @@ Líder Resíduos: gestão de resíduos em todo o Brasil
 Ajudamos empresas de todo o Brasil a dar o destino adequado aos seus resíduos e a transformar recicláveis em receita.
 
 ## Intro
-### Nossa história
+### Sobre a Líder
 
 A Líder Resíduos é uma empresa mineira especializada em coleta, transporte e destinação de resíduos, compra de materiais recicláveis e aluguel de equipamentos. Atendemos empresas em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana.
-
-[CONFIRMAR ano de fundação e história: como a empresa começou, quem fundou e como cresceu]
 
 Nossa sede, com 16.000 m², fica na Av. Ivair Nogueira do Pinho, 256, em Betim, e contamos com frota própria de caminhões e equipamentos.
 
