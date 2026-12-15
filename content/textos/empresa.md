@@ -64,7 +64,7 @@ Belo Horizonte, Contagem, Betim, Região Metropolitana de BH e Todo o Brasil
 
 ## FAQ
 **Onde fica a Líder Resíduos?**
-Na Av. Ivair Nogueira do Pinho, 256, em Betim/MG [CONFIRMAR bairro e CEP: este documento informa Monte Verde, CEP 32653-636, e o de Contato, Estância do Sereno, CEP 32657-500].
+Na Av. Ivair Nogueira do Pinho, 256, Monte Verde, Betim/MG, CEP 32653-636.
 
 **Qual o horário de atendimento?**
 Das 8h às 17h.
