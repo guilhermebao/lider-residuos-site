@@ -26,7 +26,7 @@ export function Component() {
         kicker={page.kicker}
         title={page.h1}
         lead={page.lead}
-        photo={{ alt: 'Equipe da Líder Resíduos com EPI', placeholder: 'Foto: equipe com EPI' }}
+        photo={{ src: '/img/empresa/equipe-epi.webp', alt: 'Equipe com equipamentos de proteção individual', placeholder: 'Foto: equipe com EPI' }}
         actions={
           <Button href={whatsappHref()} variant="sprout">
             Falar com a Líder
