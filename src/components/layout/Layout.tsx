@@ -4,10 +4,20 @@ import { Header } from './Header'
 import { Footer } from './Footer'
 import { MobileStickyBar } from './MobileStickyBar'
 import { RouteTracker } from './RouteTracker'
+import { useEffect } from 'react'
 
 export function Layout() {
   const matches = useMatches() as { handle?: { servicePage?: boolean } }[]
   const isServicePage = matches.some((m) => m.handle?.servicePage)
+
+  // Página carregou bem: libera nova recarga automática num próximo deploy
+  useEffect(() => {
+    try {
+      sessionStorage.removeItem('lr-reload-after-deploy')
+    } catch {
+      /* ignora */
+    }
+  }, [])
 
   return (
     <>

@@ -1,5 +1,6 @@
 import type { RouteRecord } from 'vite-react-ssg'
 import { Layout } from './components/layout/Layout'
+import { RouteError } from './components/layout/RouteError'
 import { ServicePage } from './pages/ServicePage'
 import { EmBreve } from './pages/EmBreve'
 import { servicePages } from './content'
@@ -8,6 +9,7 @@ export const routes: RouteRecord[] = [
   {
     path: '/',
     element: <Layout />,
+    errorElement: <RouteError />,
     entry: 'src/components/layout/Layout.tsx',
     children: [
       { index: true, lazy: () => import('./pages/Home') },
