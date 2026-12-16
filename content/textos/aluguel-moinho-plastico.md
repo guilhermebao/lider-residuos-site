@@ -37,7 +37,7 @@ A Líder também compra o plástico moído e separado por tipo, o que ajuda a pa
 - Peças rejeitadas e sobras de produção
 - Caixas e engradados
 - Frascos, bombonas e embalagens rígidas
-- Filmes e plásticos flexíveis [CONFIRMAR modelo adequado]
+- Filmes e plásticos flexíveis
 
 ## Como funciona
 1. **Material** — Você informa o tipo de plástico e o volume mensal.
