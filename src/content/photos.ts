@@ -16,6 +16,19 @@ const byKicker: Record<string, string> = {
 
 /** Slugs com foto em public/img/servicos/<slug>.webp */
 const withPhoto = new Set<string>([
+  'software-gestao-residuos',
+  'transporte-residuos-quimicos',
+  'destinacao-residuos-perigosos',
+  'destinacao-final-residuos',
+  'destinacao-residuos-industriais',
+  'destinacao-residuos-da-construcao-civil',
+  'empresa-gerenciamento-residuos',
+  'desmanche-industrial',
+  'desmanche-maquinas-industriais',
+  'aluguel-prensa-enfardadeira-reciclagem',
+  'locacao-triturador',
+  'descaracterizacao-residuos',
+  'transporte-residuos-perigosos',
   'empresa-coleta-residuos-industriais',
   'transporte-residuos',
   'compra-sucata-cobre',
