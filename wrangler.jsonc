@@ -1,0 +1,12 @@
+// Cloudflare Workers (static assets). O build (npm run build) gera ./dist.
+{
+  "name": "lider-residuos-site",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    // /empresa.html é servido em /empresa (sem barra); /empresa.html e /empresa/ redirecionam
+    "html_handling": "auto-trailing-slash",
+    // endereços inexistentes mostram a nossa 404.html com status 404
+    "not_found_handling": "404-page"
+  }
+}
