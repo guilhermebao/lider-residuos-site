@@ -1,4 +1,4 @@
-// Atualiza os 301 do vercel.json e do public/.htaccess a partir de content/redirects.json.
+// Atualiza os 301 do vercel.json, do public/.htaccess e do public/_redirects a partir de content/redirects.json.
 // Uso: npm run redirects
 import { readFileSync, writeFileSync } from 'node:fs'
 
@@ -23,4 +23,12 @@ if (ht.includes(START)) {
 }
 writeFileSync('public/.htaccess', ht)
 
-console.log(`${entries.length} redirecionamentos aplicados em vercel.json e public/.htaccess`)
+// _redirects (Cloudflare Pages / Netlify)
+writeFileSync(
+  'public/_redirects',
+  `# Gerado por npm run redirects a partir de content/redirects.json\n${entries
+    .flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
+    .join('\n')}\n`,
+)
+
+console.log(`${entries.length} redirecionamentos aplicados em vercel.json, public/.htaccess e public/_redirects`)

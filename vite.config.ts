@@ -14,7 +14,7 @@ export default defineConfig({
   ssgOptions: {
     entry: 'src/main.tsx',
     // /pagina -> /pagina/index.html: funciona na Vercel e em qualquer hospedagem estática (Apache/cPanel)
-    dirStyle: 'nested',
+    dirStyle: 'flat',
     onFinished(dir: string) {
       // Página 404 na raiz (Vercel e Apache usam /404.html)
       const notFound = join(dir, '404', 'index.html')
