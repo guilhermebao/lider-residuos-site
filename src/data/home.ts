@@ -69,7 +69,7 @@ export const statsAreIllustrative = false
 export const clients = [
   { icon: 'factory', name: 'Indústrias', text: 'Sucata ferrosa e não ferrosa, papelão, plástico e resíduos de processo' },
   { icon: 'construction', name: 'Construção civil', text: 'Entulho, madeira, metais e caçambas' },
-  { icon: 'restaurant', name: 'Restaurantes', text: 'Orgânicos, óleo, vidro e embalagens' },
+  { icon: 'mining', name: 'Mineração', text: 'Sucata metálica, resíduos industriais e locação de equipamentos' },
   { icon: 'kitchen', name: 'Cozinhas industriais', text: 'Grandes volumes de orgânicos e embalagens' },
 ] as const
 

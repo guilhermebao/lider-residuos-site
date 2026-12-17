@@ -24,7 +24,7 @@ Chapas, tubos, peças e equipamentos de inox: cotação conforme o tipo, pesagem
 ## Intro
 ### Venda sua sucata de inox
 
-A Líder Resíduos faz compra de sucata de inox em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, cozinhas industriais, restaurantes, hospitais e serralherias.
+A Líder Resíduos faz compra de sucata de inox em todo o Brasil, com foco em Belo Horizonte, Contagem, Betim e região metropolitana. Compramos de indústrias, cozinhas industriais, hospitais e serralherias.
 
 O preço do inox sucata depende do tipo de liga e da limpeza do material. Inox separado de outros metais e sem contaminação tem melhor valor.
 

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Factory, HardHat, Soup, UtensilsCrossed, type LucideIcon } from 'lucide-react'
+import { Factory, HardHat, Pickaxe, Soup, type LucideIcon } from 'lucide-react'
 import { Seo } from '../components/Seo'
 import { Button } from '../components/ui/Button'
 import { Photo } from '../components/ui/Photo'
@@ -13,7 +13,7 @@ import { localBusinessSchema } from '../lib/schema'
 const clientIcons: Record<(typeof clients)[number]['icon'], LucideIcon> = {
   factory: Factory,
   construction: HardHat,
-  restaurant: UtensilsCrossed,
+  mining: Pickaxe,
   kitchen: Soup,
 }
 
