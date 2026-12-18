@@ -53,8 +53,8 @@ export function Component() {
           </div>
           <Photo
             priority
-            src="/img/home/caminhao-cacamba.webp"
-            alt="Caminhão poliguindaste descarregando caçamba de resíduos"
+            src="/img/empresa/equipe-epi.webp"
+            alt="Equipe com equipamentos de proteção individual"
             placeholder="Foto: caminhão da Líder com o logo"
             className="h-[220px] w-full min-w-0 rounded-[20px] md:h-[400px] md:rounded-[24px] lg:flex-[1_1_420px]"
           />
