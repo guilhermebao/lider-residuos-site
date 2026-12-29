@@ -86,7 +86,7 @@ function fieldsFor(variant: NonNullable<Props['variant']>): Field[] {
       empresa,
       cnpj,
       telefone,
-      { name: 'email', label: 'E-mail', type: 'email', autoComplete: 'email' },
+      { name: 'email', label: 'E-mail', type: 'email', autoComplete: 'email', required: true },
       { name: 'cidade', label: 'Cidade', autoComplete: 'address-level2' },
       { name: 'interesse', label: 'O que você precisa', kind: 'select', options: interestOptions.contact, wide: true },
       { ...mensagem, label: 'Mensagem' },
