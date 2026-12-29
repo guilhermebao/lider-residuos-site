@@ -35,20 +35,47 @@ type Field = {
   placeholder?: string
 }
 
-/** Formata enquanto digita: 00.000.000/0000-00 */
+/**
+ * CNPJ numérico ou alfanumérico (Receita Federal, desde julho/2026):
+ * 12 caracteres [0-9A-Z] + 2 dígitos verificadores numéricos.
+ * Cálculo do DV em módulo 11 com o valor de cada caractere = código ASCII - 48.
+ */
+function cleanCnpj(value: string) {
+  const raw = value.toUpperCase().replace(/[^0-9A-Z]/g, '')
+  const body = raw.slice(0, 12)
+  const dv = raw.slice(12).replace(/\D/g, '').slice(0, 2)
+  return body + dv
+}
+
+function isValidCnpj(value: string) {
+  const c = cleanCnpj(value)
+  if (!/^[0-9A-Z]{12}\d{2}$/.test(c) || /^(\d)\1+$/.test(c)) return false
+  const v = (ch: string) => ch.charCodeAt(0) - 48
+  const dv = (len: number) => {
+    const w = len === 12 ? [5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2] : [6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2]
+    const r = w.reduce((acc, n, i) => acc + n * v(c[i]), 0) % 11
+    return r < 2 ? 0 : 11 - r
+  }
+  return dv(12) === Number(c[12]) && dv(13) === Number(c[13])
+}
+
+/** Formata enquanto digita: XX.XXX.XXX/XXXX-XX */
 function formatCnpj(value: string) {
-  const d = value.replace(/\D/g, '').slice(0, 14)
-  return d
-    .replace(/^(\d{2})(\d)/, '$1.$2')
-    .replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3')
-    .replace(/\.(\d{3})(\d)/, '.$1/$2')
-    .replace(/(\d{4})(\d)/, '$1-$2')
+  const c = cleanCnpj(value)
+  let out = ''
+  for (let i = 0; i < c.length; i++) {
+    if (i === 2 || i === 5) out += '.'
+    else if (i === 8) out += '/'
+    else if (i === 12) out += '-'
+    out += c[i]
+  }
+  return out
 }
 
 function fieldsFor(variant: NonNullable<Props['variant']>): Field[] {
   const nome: Field = { name: 'nome', label: 'Nome', autoComplete: 'name', required: true }
   const empresa: Field = { name: 'empresa', label: 'Empresa', autoComplete: 'organization' }
-  const cnpj: Field = { name: 'cnpj', label: 'CNPJ', mask: 'cnpj', placeholder: '00.000.000/0000-00' }
+  const cnpj: Field = { name: 'cnpj', label: 'CNPJ', mask: 'cnpj', required: true, placeholder: '00.000.000/0000-00' }
   const telefone: Field = { name: 'telefone', label: 'Telefone / WhatsApp', type: 'tel', autoComplete: 'tel', required: true }
   const mensagem: Field = { name: 'mensagem', label: 'Tipo e volume do resíduo', kind: 'textarea', wide: true }
 
@@ -122,10 +149,19 @@ export function ContactForm({ variant = 'full', origin, submitLabel = 'Enviar pe
                 id={fid}
                 name={f.name}
                 type={f.type ?? 'text'}
-                inputMode={f.type === 'tel' ? 'tel' : f.mask === 'cnpj' ? 'numeric' : undefined}
+                inputMode={f.type === 'tel' ? 'tel' : undefined}
+                autoCapitalize={f.mask === 'cnpj' ? 'characters' : undefined}
                 placeholder={f.placeholder}
                 maxLength={f.mask === 'cnpj' ? 18 : undefined}
-                onInput={f.mask === 'cnpj' ? (e) => (e.currentTarget.value = formatCnpj(e.currentTarget.value)) : undefined}
+                onInput={
+                  f.mask === 'cnpj'
+                    ? (e) => {
+                        const el = e.currentTarget
+                        el.value = formatCnpj(el.value)
+                        el.setCustomValidity(el.value && !isValidCnpj(el.value) ? 'Informe um CNPJ válido.' : '')
+                      }
+                    : undefined
+                }
                 autoComplete={f.autoComplete}
                 required={f.required}
                 className={inputCls}
