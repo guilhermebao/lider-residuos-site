@@ -48,7 +48,7 @@ function formatCnpj(value: string) {
 function fieldsFor(variant: NonNullable<Props['variant']>): Field[] {
   const nome: Field = { name: 'nome', label: 'Nome', autoComplete: 'name', required: true }
   const empresa: Field = { name: 'empresa', label: 'Empresa', autoComplete: 'organization' }
-  const cnpj: Field = { name: 'cnpj', label: 'CNPJ (opcional)', mask: 'cnpj', placeholder: '00.000.000/0000-00' }
+  const cnpj: Field = { name: 'cnpj', label: 'CNPJ', mask: 'cnpj', placeholder: '00.000.000/0000-00' }
   const telefone: Field = { name: 'telefone', label: 'Telefone / WhatsApp', type: 'tel', autoComplete: 'tel', required: true }
   const mensagem: Field = { name: 'mensagem', label: 'Tipo e volume do resíduo', kind: 'textarea', wide: true }
 
