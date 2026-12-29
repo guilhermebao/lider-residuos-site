@@ -31,26 +31,40 @@ type Field = {
   wide?: boolean
   kind?: 'input' | 'select' | 'textarea'
   options?: string[]
+  mask?: 'cnpj'
+  placeholder?: string
+}
+
+/** Formata enquanto digita: 00.000.000/0000-00 */
+function formatCnpj(value: string) {
+  const d = value.replace(/\D/g, '').slice(0, 14)
+  return d
+    .replace(/^(\d{2})(\d)/, '$1.$2')
+    .replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3')
+    .replace(/\.(\d{3})(\d)/, '.$1/$2')
+    .replace(/(\d{4})(\d)/, '$1-$2')
 }
 
 function fieldsFor(variant: NonNullable<Props['variant']>): Field[] {
   const nome: Field = { name: 'nome', label: 'Nome', autoComplete: 'name', required: true }
   const empresa: Field = { name: 'empresa', label: 'Empresa', autoComplete: 'organization' }
+  const cnpj: Field = { name: 'cnpj', label: 'CNPJ (opcional)', mask: 'cnpj', placeholder: '00.000.000/0000-00' }
   const telefone: Field = { name: 'telefone', label: 'Telefone / WhatsApp', type: 'tel', autoComplete: 'tel', required: true }
   const mensagem: Field = { name: 'mensagem', label: 'Tipo e volume do resíduo', kind: 'textarea', wide: true }
 
-  if (variant === 'compact') return [nome, empresa, telefone, mensagem]
+  if (variant === 'compact') return [nome, empresa, cnpj, telefone, mensagem]
   if (variant === 'contact')
     return [
       nome,
       empresa,
+      cnpj,
       telefone,
       { name: 'email', label: 'E-mail', type: 'email', autoComplete: 'email' },
       { name: 'cidade', label: 'Cidade', autoComplete: 'address-level2' },
-      { name: 'interesse', label: 'O que você precisa', kind: 'select', options: interestOptions.contact },
+      { name: 'interesse', label: 'O que você precisa', kind: 'select', options: interestOptions.contact, wide: true },
       { ...mensagem, label: 'Mensagem' },
     ]
-  return [nome, empresa, telefone, { name: 'interesse', label: 'Eu quero', kind: 'select', options: interestOptions.full }, mensagem]
+  return [nome, empresa, cnpj, telefone, { name: 'interesse', label: 'Eu quero', kind: 'select', options: interestOptions.full, wide: true }, mensagem]
 }
 
 export function ContactForm({ variant = 'full', origin, submitLabel = 'Enviar pedido de orçamento' }: Props) {
@@ -108,7 +122,10 @@ export function ContactForm({ variant = 'full', origin, submitLabel = 'Enviar pe
                 id={fid}
                 name={f.name}
                 type={f.type ?? 'text'}
-                inputMode={f.type === 'tel' ? 'tel' : undefined}
+                inputMode={f.type === 'tel' ? 'tel' : f.mask === 'cnpj' ? 'numeric' : undefined}
+                placeholder={f.placeholder}
+                maxLength={f.mask === 'cnpj' ? 18 : undefined}
+                onInput={f.mask === 'cnpj' ? (e) => (e.currentTarget.value = formatCnpj(e.currentTarget.value)) : undefined}
                 autoComplete={f.autoComplete}
                 required={f.required}
                 className={inputCls}
